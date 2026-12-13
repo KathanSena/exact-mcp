@@ -16,7 +16,8 @@
     "start": "node dist/index.js",
     "playground": "tsx src/index.ts --playground",
     "bench:gen": "python3 bench/generate.py > bench/questions.jsonl",
-    "bench:llm": "tsx bench/run.ts llm && tsx bench/run.ts llm_tool && tsx bench/report.ts"
+    "bench:llm": "tsx bench/run.ts llm && tsx bench/run.ts llm_tool && tsx bench/report.ts",
+    "fuzz": "tsx bench/fuzz.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",

@@ -55,7 +55,7 @@ A typo in either unit table, a rounding bug, or a calendar edge case makes the e
 | Solver | Overall | units | money | dates | finance |
 |---|---|---|---|---|---|
 | **Exact MCP** | **100.0% (1000/1000)** | 200/200 | 250/250 | 250/250 | 300/300 |
-| Naive float one-liners (plain JS `Number`, `toFixed`, `Date`) | 93.0% (543/584 attempted) | n/a | 222/250 | 71/84 | 250/250 |
+| Naive float one-liners (plain JS `Number`, `toFixed`, `Date`) | 92.8% (542/584 attempted) | n/a | 222/250 | 72/84 | 248/250 |
 
 The float baseline is **not an LLM** and only covers questions a short float one-liner can attempt (584 of 1,000). It fails exactly where conventions matter: penny rounding, splits that must sum, and month-end dates.
 
@@ -70,13 +70,18 @@ npm run bench:llm                        # model alone vs model + Exact MCP, the
 
 `llm` asks each question with no tools. `llm_tool` lets the model call the four tools and scores its final answer. (The runner was verified against a mock API; I have not published live model numbers in this repo because none were run.)
 
+### Fuzzing found a real bug
+
+`npm run fuzz` throws 78,000 random inputs (all rounding modes, all four currencies' minor units, weighted splits, DST zones, business-day ranges) at both engines. An earlier version disagreed on 24 weighted splits: the primary engine broke ties between equal fractional remainders using rounded quotients. The exact engine was right, the tool would have refused to answer, and the disagreement exposed the bug. The primary now compares remainders exactly and the regression is in the test suite. Current run: 78,000 calls, 0 disagreements, 0 unexpected errors.
+
 ## Quick start
 
 ```bash
 npm install
-npm test                 # 21 tests: engines, every unit pair, DST, fault injection, MCP over stdio
+npm test                 # 22 tests: engines, every unit pair, DST, fault injection, MCP over stdio
 npm run playground       # http://localhost:8787  live challenge page
 npm run bench            # engines + float baseline on all 1,000 questions
+npm run fuzz             # 78,000 random calls; any engine disagreement is reported
 ```
 
 Use as an MCP server (Claude Desktop, Claude Code, or any MCP client):

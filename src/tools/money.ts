@@ -172,10 +172,12 @@ export function money(args: MoneyArgs): ExactResult {
       // primary: largest-remainder with decimal.js
       const wP = weights.map((w, i) => dec(w, `values[${i}]`));
       const sumW = wP.reduce((a, b) => a.plus(b), new Decimal(0));
-      const ideal = wP.map((w) => totalMinorP.times(w).div(sumW));
-      const floors = ideal.map((x) => x.floor());
+      // exact: share_i = (total * w_i) / sumW. Compare remainders as exact integers-over-sumW, never as rounded quotients.
+      const prod = wP.map((w) => totalMinorP.times(w));
+      const rem = prod.map((x) => x.mod(sumW));
+      const floors = prod.map((x, i) => x.minus(rem[i]).div(sumW));
       let left = totalMinorP.minus(floors.reduce((a, b) => a.plus(b), new Decimal(0))).toNumber();
-      const order = ideal.map((x, i) => ({ i, r: x.minus(floors[i]) })).sort((a, b) => b.r.cmp(a.r) || a.i - b.i);
+      const order = rem.map((r, i) => ({ i, r })).sort((a, b) => b.r.cmp(a.r) || a.i - b.i);
       const outP = floors.map((f) => f);
       for (const o of order) {
         if (left <= 0) break;

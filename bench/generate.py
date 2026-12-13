@@ -136,11 +136,18 @@ for i in range(250):
         how = "Round to the minor unit after each discount." if each else "Do not round until the end."
         emit("money", "money", {"operation": kind, "currency": cur, "amount": a, "values": ps, "round_each_step": each}, f"An item costs {a} {cur}. Apply these discounts in order: {', '.join(p + '%' for p in ps)}. {how} {RULE} What is the final price?", t, "string_num")
     else:
-        parts = random.randint(3, 9); total = amt(dp, 10, 900, 0)
+        total = amt(dp, 10, 900, 0)
         minor = int(F(total) * 10**dp)
-        sh = split_lr(minor, [1] * parts)
-        t = ",".join(fmt(F(x, 10**dp), dp) for x in sh)
-        emit("money", "money", {"operation": kind, "currency": cur, "amount": total, "parts": parts}, f"Split {total} {cur} between {parts} people so the shares add up exactly. Work in minor units: give every share the floor, then give the leftover minor units one each to the earliest shares (all remainders are equal here). List the shares in order, separated by commas.", t, "list_num")
+        if random.random() < 0.5:
+            parts = random.randint(3, 9)
+            sh = split_lr(minor, [1] * parts)
+            t = ",".join(fmt(F(x, 10**dp), dp) for x in sh)
+            emit("money", "money", {"operation": kind, "currency": cur, "amount": total, "parts": parts}, f"Split {total} {cur} between {parts} people so the shares add up exactly. Work in minor units: give every share the floor, then give the leftover minor units one each to the earliest shares (all remainders are equal here). List the shares in order, separated by commas.", t, "list_num")
+        else:
+            w = [random.randint(1, 9) for _ in range(random.randint(3, 7))]
+            sh = split_lr(minor, w)
+            t = ",".join(fmt(F(x, 10**dp), dp) for x in sh)
+            emit("money", "money", {"operation": kind, "currency": cur, "amount": total, "values": w}, f"Split {total} {cur} in the ratio {':'.join(map(str, w))} so the shares add up exactly. Work in whole minor units: each share's exact portion is total x weight / sum of weights; give every share the floor of its exact portion, then give the leftover minor units one each in order of largest fractional remainder (if remainders are equal, the earlier share first). List the shares in order, separated by commas.", t, "list_num")
 
 # ---------------------------------------------------------------- dates (250)
 ZONES = ["Europe/London", "America/New_York", "Asia/Tokyo", "Australia/Sydney", "Asia/Kolkata", "America/Los_Angeles", "Europe/Berlin", "UTC", "Africa/Lagos", "America/Sao_Paulo"]

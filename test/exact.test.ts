@@ -75,6 +75,11 @@ describe("money", () => {
     const sum = w.reduce((s, x) => s + Math.round(Number(x) * 100), 0);
     expect(sum).toBe(1000);
   });
+  it("weighted split: equal fractional remainders are ties broken by position (regression from fuzzing)", () => {
+    expect(val("money", { operation: "split", currency: "USD", amount: "344.60", values: [4, 1, 1] })).toBe("229.74,57.43,57.43");
+    expect(val("money", { operation: "split", currency: "USD", amount: "46.76", values: [4, 1, 5, 4, 7] })).toBe("8.91,2.23,11.13,8.91,15.58");
+    expect(val("money", { operation: "split", currency: "USD", amount: "874.92", values: [6, 2, 5, 2, 7, 6, 8] })).toBe("145.82,48.61,121.52,48.61,170.12,145.82,194.42");
+  });
   it("tax inclusive and exclusive", () => {
     const r = runTool("money", { operation: "tax_inclusive", currency: "GBP", amount: "119.99", percent: "20" });
     expect(r.value).toBe("99.99");

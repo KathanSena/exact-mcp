@@ -141,3 +141,26 @@ export function formatScaled(scaled: bigint, dp: number): string {
   }
   return (neg && /[1-9]/.test(s) ? "-" : "") + s;
 }
+
+/**
+ * x^n for the secondary engine. Small exponents are exact rationals. Large exponents (e.g. daily
+ * compounding over decades) would create numbers with millions of digits, so they use BigInt
+ * fixed-point arithmetic with 250 decimal digits and square-and-multiply; the accumulated error is
+ * below n * 10^-249, far smaller than any rounding the tools apply.
+ */
+export function powFast(x: Q, n: number): Q {
+  if (n <= 200) return x.pow(n);
+  const D = 250n;
+  const S = 10n ** D;
+  const mul = (a: bigint, b: bigint) => (a * b + S / 2n) / S; // values are positive here
+  if (x.sign() <= 0) return x.pow(n);
+  let base = (x.n * S + x.d / 2n) / x.d;
+  let result = S;
+  let e = n;
+  while (e > 0) {
+    if (e & 1) result = mul(result, base);
+    e >>= 1;
+    if (e > 0) base = mul(base, base);
+  }
+  return new Q(result, S);
+}

@@ -1,3 +1,4 @@
+import { powFast } from "../engines/rational.js";
 import { Decimal, Q, ExactError, dec, rat, roundMode, decimals, decFixed, finish, checkClaim, sameNumber, type ExactResult } from "../core.js";
 
 export interface FinanceArgs {
@@ -81,7 +82,7 @@ export function finance(args: FinanceArgs): ExactResult {
       const iQ = rQ.div(Q.of(100)).div(Q.of(m));
       const fv = P.times(powInt(new Decimal(1).plus(i), n));
       primary = decFixed(fv, dp, mode);
-      secondary = PQ.mul(Q.of(1).add(iQ).pow(n)).toFixed(dp, mode);
+      secondary = PQ.mul(powFast(Q.of(1).add(iQ), n)).toFixed(dp, mode);
       details.interest_earned = decFixed(fv.minus(P), dp, mode);
       steps.push(`periodic rate i = ${args.annual_rate_percent}% / ${m} = ${i.toSignificantDigits(20).toString()}`);
       steps.push(`periods n = ${m} x ${args.years} = ${n}`);
@@ -95,7 +96,7 @@ export function finance(args: FinanceArgs): ExactResult {
       const m = posInt(args.periods_per_year, "periods_per_year", 366);
       const e = powInt(new Decimal(1).plus(r.div(100).div(m)), m).minus(1).times(100);
       primary = decFixed(e, dp, mode);
-      secondary = Q.of(1).add(rQ.div(Q.of(100)).div(Q.of(m))).pow(m).sub(Q.of(1)).mul(Q.of(100)).toFixed(dp, mode);
+      secondary = powFast(Q.of(1).add(rQ.div(Q.of(100)).div(Q.of(m))), m).sub(Q.of(1)).mul(Q.of(100)).toFixed(dp, mode);
       steps.push(`EAR = (1 + ${args.annual_rate_percent}%/${m})^${m} - 1 = ${e.div(100).toSignificantDigits(20).toString()}`);
       unit = "%";
       rule = "Effective annual rate = (1 + nominal/m)^m - 1.";
@@ -113,7 +114,7 @@ export function finance(args: FinanceArgs): ExactResult {
       const pay = i.isZero() ? P.div(n) : P.times(i).times(powInt(new Decimal(1).plus(i), n)).div(powInt(new Decimal(1).plus(i), n).minus(1));
       const payQ = iQ.isZero()
         ? PQ.div(Q.of(n))
-        : PQ.mul(iQ).mul(Q.of(1).add(iQ).pow(n)).div(Q.of(1).add(iQ).pow(n).sub(Q.of(1)));
+        : PQ.mul(iQ).mul(powFast(Q.of(1).add(iQ), n)).div(powFast(Q.of(1).add(iQ), n).sub(Q.of(1)));
       steps.push(`monthly rate i = ${args.annual_rate_percent}% / 12 = ${i.toSignificantDigits(20).toString()}`);
       steps.push(`payment = P x i x (1+i)^n / ((1+i)^n - 1), n = ${n}`);
       if (args.operation === "loan_payment") {
@@ -128,7 +129,7 @@ export function finance(args: FinanceArgs): ExactResult {
       } else {
         const k = posInt(args.after_payments, "after_payments", n);
         const bal = P.times(powInt(new Decimal(1).plus(i), k)).minus(pay.times(powInt(new Decimal(1).plus(i), k).minus(1)).div(i.isZero() ? 1 : i));
-        const balQ = PQ.mul(Q.of(1).add(iQ).pow(k)).sub(iQ.isZero() ? payQ.mul(Q.of(k)) : payQ.mul(Q.of(1).add(iQ).pow(k).sub(Q.of(1))).div(iQ));
+        const balQ = PQ.mul(powFast(Q.of(1).add(iQ), k)).sub(iQ.isZero() ? payQ.mul(Q.of(k)) : payQ.mul(powFast(Q.of(1).add(iQ), k).sub(Q.of(1))).div(iQ));
         const balFixed = i.isZero() ? P.minus(pay.times(k)) : bal;
         primary = decFixed(balFixed, dp, mode);
         secondary = balQ.toFixed(dp, mode);

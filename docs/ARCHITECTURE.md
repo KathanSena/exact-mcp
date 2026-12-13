@@ -41,7 +41,8 @@ Any tool accepts `claimed`. The result carries `{claimed, matches, difference}` 
 - HTTP playground (`src/playground.ts`): `POST /api/<tool>` returns the result plus the naive float answer for comparison.
 
 ## Verification
-- 21 tests: rounding modes, every unit pair across all dimensions (engines must agree), DST cases, month-end clamping, split sums, fault injection (a corrupted unit makes the tool refuse), MCP client over stdio.
+- 22 tests: rounding modes, every unit pair across all dimensions (engines must agree), DST cases, month-end clamping, split sums, fault injection (a corrupted unit makes the tool refuse), MCP client over stdio.
+- Fuzzing (`bench/fuzz.ts`): 78,000 random calls, engines must agree; it found and fixed a split tie-break bug.
 - 1,000-question benchmark with independent Python ground truth (`bench/`).
 
 ## Using sandboxes and discovery
