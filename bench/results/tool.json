@@ -1,0 +1,6028 @@
+{
+  "mode": "tool",
+  "model": null,
+  "total": 1000,
+  "correct": 1000,
+  "covered": 1000,
+  "of": 1000,
+  "by": {
+    "units": {
+      "n": 200,
+      "ok": 200
+    },
+    "money": {
+      "n": 250,
+      "ok": 250
+    },
+    "dates": {
+      "n": 250,
+      "ok": 250
+    },
+    "finance": {
+      "n": 300,
+      "ok": 300
+    }
+  },
+  "rows": [
+    {
+      "id": "units-0001",
+      "category": "units",
+      "correct": true,
+      "answer": "-363.154"
+    },
+    {
+      "id": "units-0002",
+      "category": "units",
+      "correct": true,
+      "answer": "3001.50433966"
+    },
+    {
+      "id": "units-0003",
+      "category": "units",
+      "correct": true,
+      "answer": "1262347.56571"
+    },
+    {
+      "id": "units-0004",
+      "category": "units",
+      "correct": true,
+      "answer": "4.96875"
+    },
+    {
+      "id": "units-0005",
+      "category": "units",
+      "correct": true,
+      "answer": "211.610059348"
+    },
+    {
+      "id": "units-0006",
+      "category": "units",
+      "correct": true,
+      "answer": "292.552704"
+    },
+    {
+      "id": "units-0007",
+      "category": "units",
+      "correct": true,
+      "answer": "3942.06335004"
+    },
+    {
+      "id": "units-0008",
+      "category": "units",
+      "correct": true,
+      "answer": "4235913"
+    },
+    {
+      "id": "units-0009",
+      "category": "units",
+      "correct": true,
+      "answer": "5245.2"
+    },
+    {
+      "id": "units-0010",
+      "category": "units",
+      "correct": true,
+      "answer": "0.239341274802"
+    },
+    {
+      "id": "units-0011",
+      "category": "units",
+      "correct": true,
+      "answer": "103.73"
+    },
+    {
+      "id": "units-0012",
+      "category": "units",
+      "correct": true,
+      "answer": "0.333333333333"
+    },
+    {
+      "id": "units-0013",
+      "category": "units",
+      "correct": true,
+      "answer": "6638688"
+    },
+    {
+      "id": "units-0014",
+      "category": "units",
+      "correct": true,
+      "answer": "5475.81624223"
+    },
+    {
+      "id": "units-0015",
+      "category": "units",
+      "correct": true,
+      "answer": "3082271.12811"
+    },
+    {
+      "id": "units-0016",
+      "category": "units",
+      "correct": true,
+      "answer": "8553600"
+    },
+    {
+      "id": "units-0017",
+      "category": "units",
+      "correct": true,
+      "answer": "0.707688984881"
+    },
+    {
+      "id": "units-0018",
+      "category": "units",
+      "correct": true,
+      "answer": "63.6229762557"
+    },
+    {
+      "id": "units-0019",
+      "category": "units",
+      "correct": true,
+      "answer": "33565.83538"
+    },
+    {
+      "id": "units-0020",
+      "category": "units",
+      "correct": true,
+      "answer": "269200"
+    },
+    {
+      "id": "units-0021",
+      "category": "units",
+      "correct": true,
+      "answer": "446.756"
+    },
+    {
+      "id": "units-0022",
+      "category": "units",
+      "correct": true,
+      "answer": "1100483.89435"
+    },
+    {
+      "id": "units-0023",
+      "category": "units",
+      "correct": true,
+      "answer": "436500000"
+    },
+    {
+      "id": "units-0024",
+      "category": "units",
+      "correct": true,
+      "answer": "6513415.41185"
+    },
+    {
+      "id": "units-0025",
+      "category": "units",
+      "correct": true,
+      "answer": "454093.578232"
+    },
+    {
+      "id": "units-0026",
+      "category": "units",
+      "correct": true,
+      "answer": "50336"
+    },
+    {
+      "id": "units-0027",
+      "category": "units",
+      "correct": true,
+      "answer": "0.501134383323"
+    },
+    {
+      "id": "units-0028",
+      "category": "units",
+      "correct": true,
+      "answer": "104.119315678"
+    },
+    {
+      "id": "units-0029",
+      "category": "units",
+      "correct": true,
+      "answer": "1176.17433333"
+    },
+    {
+      "id": "units-0030",
+      "category": "units",
+      "correct": true,
+      "answer": "373.524847788"
+    },
+    {
+      "id": "units-0031",
+      "category": "units",
+      "correct": true,
+      "answer": "628.52"
+    },
+    {
+      "id": "units-0032",
+      "category": "units",
+      "correct": true,
+      "answer": "10698.48"
+    },
+    {
+      "id": "units-0033",
+      "category": "units",
+      "correct": true,
+      "answer": "4.27862257136"
+    },
+    {
+      "id": "units-0034",
+      "category": "units",
+      "correct": true,
+      "answer": "84737111.5008"
+    },
+    {
+      "id": "units-0035",
+      "category": "units",
+      "correct": true,
+      "answer": "0.000424326272238"
+    },
+    {
+      "id": "units-0036",
+      "category": "units",
+      "correct": true,
+      "answer": "1849.4028019"
+    },
+    {
+      "id": "units-0037",
+      "category": "units",
+      "correct": true,
+      "answer": "2.747"
+    },
+    {
+      "id": "units-0038",
+      "category": "units",
+      "correct": true,
+      "answer": "0.0267046072358"
+    },
+    {
+      "id": "units-0039",
+      "category": "units",
+      "correct": true,
+      "answer": "823.480555556"
+    },
+    {
+      "id": "units-0040",
+      "category": "units",
+      "correct": true,
+      "answer": "0.15739351511"
+    },
+    {
+      "id": "units-0041",
+      "category": "units",
+      "correct": true,
+      "answer": "155.116666667"
+    },
+    {
+      "id": "units-0042",
+      "category": "units",
+      "correct": true,
+      "answer": "20032"
+    },
+    {
+      "id": "units-0043",
+      "category": "units",
+      "correct": true,
+      "answer": "2056.24395375"
+    },
+    {
+      "id": "units-0044",
+      "category": "units",
+      "correct": true,
+      "answer": "329.46848"
+    },
+    {
+      "id": "units-0045",
+      "category": "units",
+      "correct": true,
+      "answer": "3756.05627453"
+    },
+    {
+      "id": "units-0046",
+      "category": "units",
+      "correct": true,
+      "answer": "4505600"
+    },
+    {
+      "id": "units-0047",
+      "category": "units",
+      "correct": true,
+      "answer": "30036.8867414"
+    },
+    {
+      "id": "units-0048",
+      "category": "units",
+      "correct": true,
+      "answer": "1502246093.75"
+    },
+    {
+      "id": "units-0049",
+      "category": "units",
+      "correct": true,
+      "answer": "0.660638888889"
+    },
+    {
+      "id": "units-0050",
+      "category": "units",
+      "correct": true,
+      "answer": "0.0113049713193"
+    },
+    {
+      "id": "units-0051",
+      "category": "units",
+      "correct": true,
+      "answer": "404.577777778"
+    },
+    {
+      "id": "units-0052",
+      "category": "units",
+      "correct": true,
+      "answer": "4103000"
+    },
+    {
+      "id": "units-0053",
+      "category": "units",
+      "correct": true,
+      "answer": "61.40890944"
+    },
+    {
+      "id": "units-0054",
+      "category": "units",
+      "correct": true,
+      "answer": "1196.11111111"
+    },
+    {
+      "id": "units-0055",
+      "category": "units",
+      "correct": true,
+      "answer": "6080"
+    },
+    {
+      "id": "units-0056",
+      "category": "units",
+      "correct": true,
+      "answer": "0.466692153574"
+    },
+    {
+      "id": "units-0057",
+      "category": "units",
+      "correct": true,
+      "answer": "4.38271484375"
+    },
+    {
+      "id": "units-0058",
+      "category": "units",
+      "correct": true,
+      "answer": "1.11810519205"
+    },
+    {
+      "id": "units-0059",
+      "category": "units",
+      "correct": true,
+      "answer": "0.05645087236"
+    },
+    {
+      "id": "units-0060",
+      "category": "units",
+      "correct": true,
+      "answer": "8560080000"
+    },
+    {
+      "id": "units-0061",
+      "category": "units",
+      "correct": true,
+      "answer": "226.13"
+    },
+    {
+      "id": "units-0062",
+      "category": "units",
+      "correct": true,
+      "answer": "376.02807473"
+    },
+    {
+      "id": "units-0063",
+      "category": "units",
+      "correct": true,
+      "answer": "28.4509010197"
+    },
+    {
+      "id": "units-0064",
+      "category": "units",
+      "correct": true,
+      "answer": "4.6578"
+    },
+    {
+      "id": "units-0065",
+      "category": "units",
+      "correct": true,
+      "answer": "0.004394"
+    },
+    {
+      "id": "units-0066",
+      "category": "units",
+      "correct": true,
+      "answer": "16388.2651126"
+    },
+    {
+      "id": "units-0067",
+      "category": "units",
+      "correct": true,
+      "answer": "0.000744"
+    },
+    {
+      "id": "units-0068",
+      "category": "units",
+      "correct": true,
+      "answer": "0.986710016"
+    },
+    {
+      "id": "units-0069",
+      "category": "units",
+      "correct": true,
+      "answer": "7785459.43868"
+    },
+    {
+      "id": "units-0070",
+      "category": "units",
+      "correct": true,
+      "answer": "3632400000"
+    },
+    {
+      "id": "units-0071",
+      "category": "units",
+      "correct": true,
+      "answer": "429.836"
+    },
+    {
+      "id": "units-0072",
+      "category": "units",
+      "correct": true,
+      "answer": "0.0637587235996"
+    },
+    {
+      "id": "units-0073",
+      "category": "units",
+      "correct": true,
+      "answer": "0.00507911139014"
+    },
+    {
+      "id": "units-0074",
+      "category": "units",
+      "correct": true,
+      "answer": "2.21875"
+    },
+    {
+      "id": "units-0075",
+      "category": "units",
+      "correct": true,
+      "answer": "3.669921875"
+    },
+    {
+      "id": "units-0076",
+      "category": "units",
+      "correct": true,
+      "answer": "0.019381989623"
+    },
+    {
+      "id": "units-0077",
+      "category": "units",
+      "correct": true,
+      "answer": "595.446666667"
+    },
+    {
+      "id": "units-0078",
+      "category": "units",
+      "correct": true,
+      "answer": "7.65"
+    },
+    {
+      "id": "units-0079",
+      "category": "units",
+      "correct": true,
+      "answer": "1474.159104"
+    },
+    {
+      "id": "units-0080",
+      "category": "units",
+      "correct": true,
+      "answer": "25769594.4"
+    },
+    {
+      "id": "units-0081",
+      "category": "units",
+      "correct": true,
+      "answer": "730.076"
+    },
+    {
+      "id": "units-0082",
+      "category": "units",
+      "correct": true,
+      "answer": "1169.515"
+    },
+    {
+      "id": "units-0083",
+      "category": "units",
+      "correct": true,
+      "answer": "4.65005111111"
+    },
+    {
+      "id": "units-0084",
+      "category": "units",
+      "correct": true,
+      "answer": "1162.24"
+    },
+    {
+      "id": "units-0085",
+      "category": "units",
+      "correct": true,
+      "answer": "7506471.56767"
+    },
+    {
+      "id": "units-0086",
+      "category": "units",
+      "correct": true,
+      "answer": "633.055555556"
+    },
+    {
+      "id": "units-0087",
+      "category": "units",
+      "correct": true,
+      "answer": "0.100867603279"
+    },
+    {
+      "id": "units-0088",
+      "category": "units",
+      "correct": true,
+      "answer": "32.6620626767"
+    },
+    {
+      "id": "units-0089",
+      "category": "units",
+      "correct": true,
+      "answer": "604.778358787"
+    },
+    {
+      "id": "units-0090",
+      "category": "units",
+      "correct": true,
+      "answer": "329.34199568"
+    },
+    {
+      "id": "units-0091",
+      "category": "units",
+      "correct": true,
+      "answer": "-28.1111111111"
+    },
+    {
+      "id": "units-0092",
+      "category": "units",
+      "correct": true,
+      "answer": "2388.51550967"
+    },
+    {
+      "id": "units-0093",
+      "category": "units",
+      "correct": true,
+      "answer": "52119.6232108"
+    },
+    {
+      "id": "units-0094",
+      "category": "units",
+      "correct": true,
+      "answer": "2702900"
+    },
+    {
+      "id": "units-0095",
+      "category": "units",
+      "correct": true,
+      "answer": "1033.98158058"
+    },
+    {
+      "id": "units-0096",
+      "category": "units",
+      "correct": true,
+      "answer": "2722.11124533"
+    },
+    {
+      "id": "units-0097",
+      "category": "units",
+      "correct": true,
+      "answer": "1202.82"
+    },
+    {
+      "id": "units-0098",
+      "category": "units",
+      "correct": true,
+      "answer": "3358200"
+    },
+    {
+      "id": "units-0099",
+      "category": "units",
+      "correct": true,
+      "answer": "90381.9"
+    },
+    {
+      "id": "units-0100",
+      "category": "units",
+      "correct": true,
+      "answer": "64.6965416667"
+    },
+    {
+      "id": "units-0101",
+      "category": "units",
+      "correct": true,
+      "answer": "-67.81"
+    },
+    {
+      "id": "units-0102",
+      "category": "units",
+      "correct": true,
+      "answer": "0.644418828"
+    },
+    {
+      "id": "units-0103",
+      "category": "units",
+      "correct": true,
+      "answer": "8193.4332"
+    },
+    {
+      "id": "units-0104",
+      "category": "units",
+      "correct": true,
+      "answer": "275.267438161"
+    },
+    {
+      "id": "units-0105",
+      "category": "units",
+      "correct": true,
+      "answer": "1.5051024"
+    },
+    {
+      "id": "units-0106",
+      "category": "units",
+      "correct": true,
+      "answer": "865.936279297"
+    },
+    {
+      "id": "units-0107",
+      "category": "units",
+      "correct": true,
+      "answer": "2450.4438"
+    },
+    {
+      "id": "units-0108",
+      "category": "units",
+      "correct": true,
+      "answer": "4775.1968"
+    },
+    {
+      "id": "units-0109",
+      "category": "units",
+      "correct": true,
+      "answer": "0.379428375396"
+    },
+    {
+      "id": "units-0110",
+      "category": "units",
+      "correct": true,
+      "answer": "304.125"
+    },
+    {
+      "id": "units-0111",
+      "category": "units",
+      "correct": true,
+      "answer": "382.154"
+    },
+    {
+      "id": "units-0112",
+      "category": "units",
+      "correct": true,
+      "answer": "451410.355242"
+    },
+    {
+      "id": "units-0113",
+      "category": "units",
+      "correct": true,
+      "answer": "17918641.3169"
+    },
+    {
+      "id": "units-0114",
+      "category": "units",
+      "correct": true,
+      "answer": "96.4500955906"
+    },
+    {
+      "id": "units-0115",
+      "category": "units",
+      "correct": true,
+      "answer": "2353.85682657"
+    },
+    {
+      "id": "units-0116",
+      "category": "units",
+      "correct": true,
+      "answer": "2611647584.41"
+    },
+    {
+      "id": "units-0117",
+      "category": "units",
+      "correct": true,
+      "answer": "0.08256359045"
+    },
+    {
+      "id": "units-0118",
+      "category": "units",
+      "correct": true,
+      "answer": "42976.8"
+    },
+    {
+      "id": "units-0119",
+      "category": "units",
+      "correct": true,
+      "answer": "899623.296"
+    },
+    {
+      "id": "units-0120",
+      "category": "units",
+      "correct": true,
+      "answer": "4265989400"
+    },
+    {
+      "id": "units-0121",
+      "category": "units",
+      "correct": true,
+      "answer": "426.65"
+    },
+    {
+      "id": "units-0122",
+      "category": "units",
+      "correct": true,
+      "answer": "181694094.488"
+    },
+    {
+      "id": "units-0123",
+      "category": "units",
+      "correct": true,
+      "answer": "22702.7553396"
+    },
+    {
+      "id": "units-0124",
+      "category": "units",
+      "correct": true,
+      "answer": "10789.6992"
+    },
+    {
+      "id": "units-0125",
+      "category": "units",
+      "correct": true,
+      "answer": "1.9955"
+    },
+    {
+      "id": "units-0126",
+      "category": "units",
+      "correct": true,
+      "answer": "120.180672033"
+    },
+    {
+      "id": "units-0127",
+      "category": "units",
+      "correct": true,
+      "answer": "118709.425257"
+    },
+    {
+      "id": "units-0128",
+      "category": "units",
+      "correct": true,
+      "answer": "11.74"
+    },
+    {
+      "id": "units-0129",
+      "category": "units",
+      "correct": true,
+      "answer": "552.47550666"
+    },
+    {
+      "id": "units-0130",
+      "category": "units",
+      "correct": true,
+      "answer": "40731713407.9"
+    },
+    {
+      "id": "units-0131",
+      "category": "units",
+      "correct": true,
+      "answer": "270.372222222"
+    },
+    {
+      "id": "units-0132",
+      "category": "units",
+      "correct": true,
+      "answer": "2425.83313449"
+    },
+    {
+      "id": "units-0133",
+      "category": "units",
+      "correct": true,
+      "answer": "32.9569398613"
+    },
+    {
+      "id": "units-0134",
+      "category": "units",
+      "correct": true,
+      "answer": "3942000"
+    },
+    {
+      "id": "units-0135",
+      "category": "units",
+      "correct": true,
+      "answer": "0.000100823540806"
+    },
+    {
+      "id": "units-0136",
+      "category": "units",
+      "correct": true,
+      "answer": "1375626854.4"
+    },
+    {
+      "id": "units-0137",
+      "category": "units",
+      "correct": true,
+      "answer": "6771.26565875"
+    },
+    {
+      "id": "units-0138",
+      "category": "units",
+      "correct": true,
+      "answer": "1305709.248"
+    },
+    {
+      "id": "units-0139",
+      "category": "units",
+      "correct": true,
+      "answer": "215.531883452"
+    },
+    {
+      "id": "units-0140",
+      "category": "units",
+      "correct": true,
+      "answer": "2.8662"
+    },
+    {
+      "id": "units-0141",
+      "category": "units",
+      "correct": true,
+      "answer": "44.8166666667"
+    },
+    {
+      "id": "units-0142",
+      "category": "units",
+      "correct": true,
+      "answer": "5693311864.14"
+    },
+    {
+      "id": "units-0143",
+      "category": "units",
+      "correct": true,
+      "answer": "6458.9028284"
+    },
+    {
+      "id": "units-0144",
+      "category": "units",
+      "correct": true,
+      "answer": "16331.3276144"
+    },
+    {
+      "id": "units-0145",
+      "category": "units",
+      "correct": true,
+      "answer": "73824"
+    },
+    {
+      "id": "units-0146",
+      "category": "units",
+      "correct": true,
+      "answer": "1594000"
+    },
+    {
+      "id": "units-0147",
+      "category": "units",
+      "correct": true,
+      "answer": "1015.925"
+    },
+    {
+      "id": "units-0148",
+      "category": "units",
+      "correct": true,
+      "answer": "0.134814541298"
+    },
+    {
+      "id": "units-0149",
+      "category": "units",
+      "correct": true,
+      "answer": "0.00000153205"
+    },
+    {
+      "id": "units-0150",
+      "category": "units",
+      "correct": true,
+      "answer": "9122.87370323"
+    },
+    {
+      "id": "units-0151",
+      "category": "units",
+      "correct": true,
+      "answer": "-150.07"
+    },
+    {
+      "id": "units-0152",
+      "category": "units",
+      "correct": true,
+      "answer": "2.41151"
+    },
+    {
+      "id": "units-0153",
+      "category": "units",
+      "correct": true,
+      "answer": "44.6397637795"
+    },
+    {
+      "id": "units-0154",
+      "category": "units",
+      "correct": true,
+      "answer": "6149.33786686"
+    },
+    {
+      "id": "units-0155",
+      "category": "units",
+      "correct": true,
+      "answer": "670.5"
+    },
+    {
+      "id": "units-0156",
+      "category": "units",
+      "correct": true,
+      "answer": "157.456607616"
+    },
+    {
+      "id": "units-0157",
+      "category": "units",
+      "correct": true,
+      "answer": "2433.78668576"
+    },
+    {
+      "id": "units-0158",
+      "category": "units",
+      "correct": true,
+      "answer": "1559.78872192"
+    },
+    {
+      "id": "units-0159",
+      "category": "units",
+      "correct": true,
+      "answer": "2.18839257813"
+    },
+    {
+      "id": "units-0160",
+      "category": "units",
+      "correct": true,
+      "answer": "35.6395"
+    },
+    {
+      "id": "units-0161",
+      "category": "units",
+      "correct": true,
+      "answer": "-90.75"
+    },
+    {
+      "id": "units-0162",
+      "category": "units",
+      "correct": true,
+      "answer": "0.000195753794381"
+    },
+    {
+      "id": "units-0163",
+      "category": "units",
+      "correct": true,
+      "answer": "5472667.01157"
+    },
+    {
+      "id": "units-0164",
+      "category": "units",
+      "correct": true,
+      "answer": "0.00417962003454"
+    },
+    {
+      "id": "units-0165",
+      "category": "units",
+      "correct": true,
+      "answer": "22192"
+    },
+    {
+      "id": "units-0166",
+      "category": "units",
+      "correct": true,
+      "answer": "7.22352059968"
+    },
+    {
+      "id": "units-0167",
+      "category": "units",
+      "correct": true,
+      "answer": "6.24890204787"
+    },
+    {
+      "id": "units-0168",
+      "category": "units",
+      "correct": true,
+      "answer": "380000000"
+    },
+    {
+      "id": "units-0169",
+      "category": "units",
+      "correct": true,
+      "answer": "24.91490625"
+    },
+    {
+      "id": "units-0170",
+      "category": "units",
+      "correct": true,
+      "answer": "0.003913564"
+    },
+    {
+      "id": "units-0171",
+      "category": "units",
+      "correct": true,
+      "answer": "626.9"
+    },
+    {
+      "id": "units-0172",
+      "category": "units",
+      "correct": true,
+      "answer": "0.667572021484"
+    },
+    {
+      "id": "units-0173",
+      "category": "units",
+      "correct": true,
+      "answer": "0.000765"
+    },
+    {
+      "id": "units-0174",
+      "category": "units",
+      "correct": true,
+      "answer": "20.3494196429"
+    },
+    {
+      "id": "units-0175",
+      "category": "units",
+      "correct": true,
+      "answer": "190.481066773"
+    },
+    {
+      "id": "units-0176",
+      "category": "units",
+      "correct": true,
+      "answer": "375.889182176"
+    },
+    {
+      "id": "units-0177",
+      "category": "units",
+      "correct": true,
+      "answer": "0.0417708684663"
+    },
+    {
+      "id": "units-0178",
+      "category": "units",
+      "correct": true,
+      "answer": "8201.86113099"
+    },
+    {
+      "id": "units-0179",
+      "category": "units",
+      "correct": true,
+      "answer": "404.109643392"
+    },
+    {
+      "id": "units-0180",
+      "category": "units",
+      "correct": true,
+      "answer": "2.65"
+    },
+    {
+      "id": "units-0181",
+      "category": "units",
+      "correct": true,
+      "answer": "-51.15"
+    },
+    {
+      "id": "units-0182",
+      "category": "units",
+      "correct": true,
+      "answer": "2028032"
+    },
+    {
+      "id": "units-0183",
+      "category": "units",
+      "correct": true,
+      "answer": "0.0104638908773"
+    },
+    {
+      "id": "units-0184",
+      "category": "units",
+      "correct": true,
+      "answer": "0.03444393"
+    },
+    {
+      "id": "units-0185",
+      "category": "units",
+      "correct": true,
+      "answer": "1716.6656835"
+    },
+    {
+      "id": "units-0186",
+      "category": "units",
+      "correct": true,
+      "answer": "0.926396096795"
+    },
+    {
+      "id": "units-0187",
+      "category": "units",
+      "correct": true,
+      "answer": "7658.2052"
+    },
+    {
+      "id": "units-0188",
+      "category": "units",
+      "correct": true,
+      "answer": "1707.69997533"
+    },
+    {
+      "id": "units-0189",
+      "category": "units",
+      "correct": true,
+      "answer": "679.80511811"
+    },
+    {
+      "id": "units-0190",
+      "category": "units",
+      "correct": true,
+      "answer": "11907245.8453"
+    },
+    {
+      "id": "units-0191",
+      "category": "units",
+      "correct": true,
+      "answer": "89.7777777778"
+    },
+    {
+      "id": "units-0192",
+      "category": "units",
+      "correct": true,
+      "answer": "0.920064324346"
+    },
+    {
+      "id": "units-0193",
+      "category": "units",
+      "correct": true,
+      "answer": "0.408830280778"
+    },
+    {
+      "id": "units-0194",
+      "category": "units",
+      "correct": true,
+      "answer": "12698"
+    },
+    {
+      "id": "units-0195",
+      "category": "units",
+      "correct": true,
+      "answer": "2170439"
+    },
+    {
+      "id": "units-0196",
+      "category": "units",
+      "correct": true,
+      "answer": "18687.3252554"
+    },
+    {
+      "id": "units-0197",
+      "category": "units",
+      "correct": true,
+      "answer": "1998.94076667"
+    },
+    {
+      "id": "units-0198",
+      "category": "units",
+      "correct": true,
+      "answer": "598.367543119"
+    },
+    {
+      "id": "units-0199",
+      "category": "units",
+      "correct": true,
+      "answer": "10205198.1165"
+    },
+    {
+      "id": "units-0200",
+      "category": "units",
+      "correct": true,
+      "answer": "4610000"
+    },
+    {
+      "id": "money-0001",
+      "category": "money",
+      "correct": true,
+      "answer": "71"
+    },
+    {
+      "id": "money-0002",
+      "category": "money",
+      "correct": true,
+      "answer": "494.28"
+    },
+    {
+      "id": "money-0003",
+      "category": "money",
+      "correct": true,
+      "answer": "843.13"
+    },
+    {
+      "id": "money-0004",
+      "category": "money",
+      "correct": true,
+      "answer": "141.24"
+    },
+    {
+      "id": "money-0005",
+      "category": "money",
+      "correct": true,
+      "answer": "98.52"
+    },
+    {
+      "id": "money-0006",
+      "category": "money",
+      "correct": true,
+      "answer": "176.97"
+    },
+    {
+      "id": "money-0007",
+      "category": "money",
+      "correct": true,
+      "answer": "88.96,88.96,88.96,88.96,88.96,88.96"
+    },
+    {
+      "id": "money-0008",
+      "category": "money",
+      "correct": true,
+      "answer": "4519.754"
+    },
+    {
+      "id": "money-0009",
+      "category": "money",
+      "correct": true,
+      "answer": "643.55"
+    },
+    {
+      "id": "money-0010",
+      "category": "money",
+      "correct": true,
+      "answer": "677.169"
+    },
+    {
+      "id": "money-0011",
+      "category": "money",
+      "correct": true,
+      "answer": "346.024"
+    },
+    {
+      "id": "money-0012",
+      "category": "money",
+      "correct": true,
+      "answer": "173.233"
+    },
+    {
+      "id": "money-0013",
+      "category": "money",
+      "correct": true,
+      "answer": "25.63"
+    },
+    {
+      "id": "money-0014",
+      "category": "money",
+      "correct": true,
+      "answer": "142,142,142,142,142,142"
+    },
+    {
+      "id": "money-0015",
+      "category": "money",
+      "correct": true,
+      "answer": "2175.05"
+    },
+    {
+      "id": "money-0016",
+      "category": "money",
+      "correct": true,
+      "answer": "811.70"
+    },
+    {
+      "id": "money-0017",
+      "category": "money",
+      "correct": true,
+      "answer": "366.54"
+    },
+    {
+      "id": "money-0018",
+      "category": "money",
+      "correct": true,
+      "answer": "279.47"
+    },
+    {
+      "id": "money-0019",
+      "category": "money",
+      "correct": true,
+      "answer": "166.86"
+    },
+    {
+      "id": "money-0020",
+      "category": "money",
+      "correct": true,
+      "answer": "641.15"
+    },
+    {
+      "id": "money-0021",
+      "category": "money",
+      "correct": true,
+      "answer": "21.84,21.84,21.84,21.84,21.84,21.84,21.84,21.84"
+    },
+    {
+      "id": "money-0022",
+      "category": "money",
+      "correct": true,
+      "answer": "173"
+    },
+    {
+      "id": "money-0023",
+      "category": "money",
+      "correct": true,
+      "answer": "142.781"
+    },
+    {
+      "id": "money-0024",
+      "category": "money",
+      "correct": true,
+      "answer": "1034.77"
+    },
+    {
+      "id": "money-0025",
+      "category": "money",
+      "correct": true,
+      "answer": "304.46"
+    },
+    {
+      "id": "money-0026",
+      "category": "money",
+      "correct": true,
+      "answer": "163.30"
+    },
+    {
+      "id": "money-0027",
+      "category": "money",
+      "correct": true,
+      "answer": "181.97"
+    },
+    {
+      "id": "money-0028",
+      "category": "money",
+      "correct": true,
+      "answer": "111.42,111.42,111.42,111.42,111.42,111.42,111.42,111.42"
+    },
+    {
+      "id": "money-0029",
+      "category": "money",
+      "correct": true,
+      "answer": "2339"
+    },
+    {
+      "id": "money-0030",
+      "category": "money",
+      "correct": true,
+      "answer": "660.84"
+    },
+    {
+      "id": "money-0031",
+      "category": "money",
+      "correct": true,
+      "answer": "199.98"
+    },
+    {
+      "id": "money-0032",
+      "category": "money",
+      "correct": true,
+      "answer": "333"
+    },
+    {
+      "id": "money-0033",
+      "category": "money",
+      "correct": true,
+      "answer": "168.82"
+    },
+    {
+      "id": "money-0034",
+      "category": "money",
+      "correct": true,
+      "answer": "426.14"
+    },
+    {
+      "id": "money-0035",
+      "category": "money",
+      "correct": true,
+      "answer": "178.88,178.87,178.87"
+    },
+    {
+      "id": "money-0036",
+      "category": "money",
+      "correct": true,
+      "answer": "166.50"
+    },
+    {
+      "id": "money-0037",
+      "category": "money",
+      "correct": true,
+      "answer": "478.29"
+    },
+    {
+      "id": "money-0038",
+      "category": "money",
+      "correct": true,
+      "answer": "275.90"
+    },
+    {
+      "id": "money-0039",
+      "category": "money",
+      "correct": true,
+      "answer": "245.148"
+    },
+    {
+      "id": "money-0040",
+      "category": "money",
+      "correct": true,
+      "answer": "165.301"
+    },
+    {
+      "id": "money-0041",
+      "category": "money",
+      "correct": true,
+      "answer": "471.96"
+    },
+    {
+      "id": "money-0042",
+      "category": "money",
+      "correct": true,
+      "answer": "21.85,21.85,21.85,21.85,21.85,21.85,21.84,21.84,21.84"
+    },
+    {
+      "id": "money-0043",
+      "category": "money",
+      "correct": true,
+      "answer": "234.447"
+    },
+    {
+      "id": "money-0044",
+      "category": "money",
+      "correct": true,
+      "answer": "356.48"
+    },
+    {
+      "id": "money-0045",
+      "category": "money",
+      "correct": true,
+      "answer": "349.18"
+    },
+    {
+      "id": "money-0046",
+      "category": "money",
+      "correct": true,
+      "answer": "634.35"
+    },
+    {
+      "id": "money-0047",
+      "category": "money",
+      "correct": true,
+      "answer": "159.75"
+    },
+    {
+      "id": "money-0048",
+      "category": "money",
+      "correct": true,
+      "answer": "439.94"
+    },
+    {
+      "id": "money-0049",
+      "category": "money",
+      "correct": true,
+      "answer": "144.69,144.69,144.69,144.69,144.69,144.69"
+    },
+    {
+      "id": "money-0050",
+      "category": "money",
+      "correct": true,
+      "answer": "869"
+    },
+    {
+      "id": "money-0051",
+      "category": "money",
+      "correct": true,
+      "answer": "986.69"
+    },
+    {
+      "id": "money-0052",
+      "category": "money",
+      "correct": true,
+      "answer": "36.84"
+    },
+    {
+      "id": "money-0053",
+      "category": "money",
+      "correct": true,
+      "answer": "426.74"
+    },
+    {
+      "id": "money-0054",
+      "category": "money",
+      "correct": true,
+      "answer": "196.042"
+    },
+    {
+      "id": "money-0055",
+      "category": "money",
+      "correct": true,
+      "answer": "422.69"
+    },
+    {
+      "id": "money-0056",
+      "category": "money",
+      "correct": true,
+      "answer": "21.44,21.44,21.43,21.43,21.43,21.43"
+    },
+    {
+      "id": "money-0057",
+      "category": "money",
+      "correct": true,
+      "answer": "3132.23"
+    },
+    {
+      "id": "money-0058",
+      "category": "money",
+      "correct": true,
+      "answer": "809.613"
+    },
+    {
+      "id": "money-0059",
+      "category": "money",
+      "correct": true,
+      "answer": "778.78"
+    },
+    {
+      "id": "money-0060",
+      "category": "money",
+      "correct": true,
+      "answer": "322.90"
+    },
+    {
+      "id": "money-0061",
+      "category": "money",
+      "correct": true,
+      "answer": "163.80"
+    },
+    {
+      "id": "money-0062",
+      "category": "money",
+      "correct": true,
+      "answer": "199.79"
+    },
+    {
+      "id": "money-0063",
+      "category": "money",
+      "correct": true,
+      "answer": "65.28,65.28,65.28,65.28,65.28,65.28,65.27,65.27,65.27"
+    },
+    {
+      "id": "money-0064",
+      "category": "money",
+      "correct": true,
+      "answer": "5862.79"
+    },
+    {
+      "id": "money-0065",
+      "category": "money",
+      "correct": true,
+      "answer": "961.162"
+    },
+    {
+      "id": "money-0066",
+      "category": "money",
+      "correct": true,
+      "answer": "987.299"
+    },
+    {
+      "id": "money-0067",
+      "category": "money",
+      "correct": true,
+      "answer": "657.60"
+    },
+    {
+      "id": "money-0068",
+      "category": "money",
+      "correct": true,
+      "answer": "90.87"
+    },
+    {
+      "id": "money-0069",
+      "category": "money",
+      "correct": true,
+      "answer": "596.76"
+    },
+    {
+      "id": "money-0070",
+      "category": "money",
+      "correct": true,
+      "answer": "42.81,42.81,42.81,42.81,42.81,42.81,42.80,42.80,42.80"
+    },
+    {
+      "id": "money-0071",
+      "category": "money",
+      "correct": true,
+      "answer": "1763.17"
+    },
+    {
+      "id": "money-0072",
+      "category": "money",
+      "correct": true,
+      "answer": "318.89"
+    },
+    {
+      "id": "money-0073",
+      "category": "money",
+      "correct": true,
+      "answer": "209.69"
+    },
+    {
+      "id": "money-0074",
+      "category": "money",
+      "correct": true,
+      "answer": "528.71"
+    },
+    {
+      "id": "money-0075",
+      "category": "money",
+      "correct": true,
+      "answer": "222"
+    },
+    {
+      "id": "money-0076",
+      "category": "money",
+      "correct": true,
+      "answer": "414.86"
+    },
+    {
+      "id": "money-0077",
+      "category": "money",
+      "correct": true,
+      "answer": "127,127,127,126"
+    },
+    {
+      "id": "money-0078",
+      "category": "money",
+      "correct": true,
+      "answer": "724.97"
+    },
+    {
+      "id": "money-0079",
+      "category": "money",
+      "correct": true,
+      "answer": "599.38"
+    },
+    {
+      "id": "money-0080",
+      "category": "money",
+      "correct": true,
+      "answer": "225.46"
+    },
+    {
+      "id": "money-0081",
+      "category": "money",
+      "correct": true,
+      "answer": "289.05"
+    },
+    {
+      "id": "money-0082",
+      "category": "money",
+      "correct": true,
+      "answer": "208.74"
+    },
+    {
+      "id": "money-0083",
+      "category": "money",
+      "correct": true,
+      "answer": "132"
+    },
+    {
+      "id": "money-0084",
+      "category": "money",
+      "correct": true,
+      "answer": "111.60,111.60,111.59,111.59,111.59,111.59,111.59,111.59"
+    },
+    {
+      "id": "money-0085",
+      "category": "money",
+      "correct": true,
+      "answer": "1158.17"
+    },
+    {
+      "id": "money-0086",
+      "category": "money",
+      "correct": true,
+      "answer": "934.65"
+    },
+    {
+      "id": "money-0087",
+      "category": "money",
+      "correct": true,
+      "answer": "450.05"
+    },
+    {
+      "id": "money-0088",
+      "category": "money",
+      "correct": true,
+      "answer": "807"
+    },
+    {
+      "id": "money-0089",
+      "category": "money",
+      "correct": true,
+      "answer": "209"
+    },
+    {
+      "id": "money-0090",
+      "category": "money",
+      "correct": true,
+      "answer": "414"
+    },
+    {
+      "id": "money-0091",
+      "category": "money",
+      "correct": true,
+      "answer": "44.31,44.31,44.31,44.31,44.31,44.31,44.31,44.31"
+    },
+    {
+      "id": "money-0092",
+      "category": "money",
+      "correct": true,
+      "answer": "719.53"
+    },
+    {
+      "id": "money-0093",
+      "category": "money",
+      "correct": true,
+      "answer": "496.37"
+    },
+    {
+      "id": "money-0094",
+      "category": "money",
+      "correct": true,
+      "answer": "259.04"
+    },
+    {
+      "id": "money-0095",
+      "category": "money",
+      "correct": true,
+      "answer": "530"
+    },
+    {
+      "id": "money-0096",
+      "category": "money",
+      "correct": true,
+      "answer": "241"
+    },
+    {
+      "id": "money-0097",
+      "category": "money",
+      "correct": true,
+      "answer": "154.80"
+    },
+    {
+      "id": "money-0098",
+      "category": "money",
+      "correct": true,
+      "answer": "47.697,47.697,47.697,47.697,47.697,47.697,47.696,47.696,47.696"
+    },
+    {
+      "id": "money-0099",
+      "category": "money",
+      "correct": true,
+      "answer": "3713.71"
+    },
+    {
+      "id": "money-0100",
+      "category": "money",
+      "correct": true,
+      "answer": "881.93"
+    },
+    {
+      "id": "money-0101",
+      "category": "money",
+      "correct": true,
+      "answer": "501.81"
+    },
+    {
+      "id": "money-0102",
+      "category": "money",
+      "correct": true,
+      "answer": "387.63"
+    },
+    {
+      "id": "money-0103",
+      "category": "money",
+      "correct": true,
+      "answer": "293"
+    },
+    {
+      "id": "money-0104",
+      "category": "money",
+      "correct": true,
+      "answer": "118.248"
+    },
+    {
+      "id": "money-0105",
+      "category": "money",
+      "correct": true,
+      "answer": "77.74,77.74,77.74,77.74,77.73,77.73"
+    },
+    {
+      "id": "money-0106",
+      "category": "money",
+      "correct": true,
+      "answer": "57.227"
+    },
+    {
+      "id": "money-0107",
+      "category": "money",
+      "correct": true,
+      "answer": "237"
+    },
+    {
+      "id": "money-0108",
+      "category": "money",
+      "correct": true,
+      "answer": "755.88"
+    },
+    {
+      "id": "money-0109",
+      "category": "money",
+      "correct": true,
+      "answer": "264.73"
+    },
+    {
+      "id": "money-0110",
+      "category": "money",
+      "correct": true,
+      "answer": "247.81"
+    },
+    {
+      "id": "money-0111",
+      "category": "money",
+      "correct": true,
+      "answer": "498.21"
+    },
+    {
+      "id": "money-0112",
+      "category": "money",
+      "correct": true,
+      "answer": "75.25,75.25,75.24,75.24,75.24,75.24,75.24"
+    },
+    {
+      "id": "money-0113",
+      "category": "money",
+      "correct": true,
+      "answer": "663.31"
+    },
+    {
+      "id": "money-0114",
+      "category": "money",
+      "correct": true,
+      "answer": "217.41"
+    },
+    {
+      "id": "money-0115",
+      "category": "money",
+      "correct": true,
+      "answer": "542.57"
+    },
+    {
+      "id": "money-0116",
+      "category": "money",
+      "correct": true,
+      "answer": "520.015"
+    },
+    {
+      "id": "money-0117",
+      "category": "money",
+      "correct": true,
+      "answer": "194.88"
+    },
+    {
+      "id": "money-0118",
+      "category": "money",
+      "correct": true,
+      "answer": "596"
+    },
+    {
+      "id": "money-0119",
+      "category": "money",
+      "correct": true,
+      "answer": "123.53,123.52,123.52,123.52,123.52"
+    },
+    {
+      "id": "money-0120",
+      "category": "money",
+      "correct": true,
+      "answer": "211.02"
+    },
+    {
+      "id": "money-0121",
+      "category": "money",
+      "correct": true,
+      "answer": "453.81"
+    },
+    {
+      "id": "money-0122",
+      "category": "money",
+      "correct": true,
+      "answer": "560"
+    },
+    {
+      "id": "money-0123",
+      "category": "money",
+      "correct": true,
+      "answer": "735.97"
+    },
+    {
+      "id": "money-0124",
+      "category": "money",
+      "correct": true,
+      "answer": "127.99"
+    },
+    {
+      "id": "money-0125",
+      "category": "money",
+      "correct": true,
+      "answer": "550.83"
+    },
+    {
+      "id": "money-0126",
+      "category": "money",
+      "correct": true,
+      "answer": "14.49,14.49,14.49,14.49,14.49,14.49,14.49,14.49,14.49"
+    },
+    {
+      "id": "money-0127",
+      "category": "money",
+      "correct": true,
+      "answer": "2711.71"
+    },
+    {
+      "id": "money-0128",
+      "category": "money",
+      "correct": true,
+      "answer": "164.87"
+    },
+    {
+      "id": "money-0129",
+      "category": "money",
+      "correct": true,
+      "answer": "925.277"
+    },
+    {
+      "id": "money-0130",
+      "category": "money",
+      "correct": true,
+      "answer": "252.77"
+    },
+    {
+      "id": "money-0131",
+      "category": "money",
+      "correct": true,
+      "answer": "202.34"
+    },
+    {
+      "id": "money-0132",
+      "category": "money",
+      "correct": true,
+      "answer": "491.47"
+    },
+    {
+      "id": "money-0133",
+      "category": "money",
+      "correct": true,
+      "answer": "150.48,150.48,150.48"
+    },
+    {
+      "id": "money-0134",
+      "category": "money",
+      "correct": true,
+      "answer": "615.50"
+    },
+    {
+      "id": "money-0135",
+      "category": "money",
+      "correct": true,
+      "answer": "436.54"
+    },
+    {
+      "id": "money-0136",
+      "category": "money",
+      "correct": true,
+      "answer": "751.64"
+    },
+    {
+      "id": "money-0137",
+      "category": "money",
+      "correct": true,
+      "answer": "530"
+    },
+    {
+      "id": "money-0138",
+      "category": "money",
+      "correct": true,
+      "answer": "146.96"
+    },
+    {
+      "id": "money-0139",
+      "category": "money",
+      "correct": true,
+      "answer": "295.28"
+    },
+    {
+      "id": "money-0140",
+      "category": "money",
+      "correct": true,
+      "answer": "14.92,14.92,14.91,14.91,14.91,14.91,14.91"
+    },
+    {
+      "id": "money-0141",
+      "category": "money",
+      "correct": true,
+      "answer": "2472.222"
+    },
+    {
+      "id": "money-0142",
+      "category": "money",
+      "correct": true,
+      "answer": "672.14"
+    },
+    {
+      "id": "money-0143",
+      "category": "money",
+      "correct": true,
+      "answer": "837"
+    },
+    {
+      "id": "money-0144",
+      "category": "money",
+      "correct": true,
+      "answer": "237.39"
+    },
+    {
+      "id": "money-0145",
+      "category": "money",
+      "correct": true,
+      "answer": "278.79"
+    },
+    {
+      "id": "money-0146",
+      "category": "money",
+      "correct": true,
+      "answer": "281.47"
+    },
+    {
+      "id": "money-0147",
+      "category": "money",
+      "correct": true,
+      "answer": "76,76,76,75,75,75,75"
+    },
+    {
+      "id": "money-0148",
+      "category": "money",
+      "correct": true,
+      "answer": "180.01"
+    },
+    {
+      "id": "money-0149",
+      "category": "money",
+      "correct": true,
+      "answer": "70.27"
+    },
+    {
+      "id": "money-0150",
+      "category": "money",
+      "correct": true,
+      "answer": "361.08"
+    },
+    {
+      "id": "money-0151",
+      "category": "money",
+      "correct": true,
+      "answer": "545.65"
+    },
+    {
+      "id": "money-0152",
+      "category": "money",
+      "correct": true,
+      "answer": "174.84"
+    },
+    {
+      "id": "money-0153",
+      "category": "money",
+      "correct": true,
+      "answer": "191.72"
+    },
+    {
+      "id": "money-0154",
+      "category": "money",
+      "correct": true,
+      "answer": "46.03,46.03,46.03,46.03,46.03,46.03"
+    },
+    {
+      "id": "money-0155",
+      "category": "money",
+      "correct": true,
+      "answer": "233.43"
+    },
+    {
+      "id": "money-0156",
+      "category": "money",
+      "correct": true,
+      "answer": "429.15"
+    },
+    {
+      "id": "money-0157",
+      "category": "money",
+      "correct": true,
+      "answer": "940.03"
+    },
+    {
+      "id": "money-0158",
+      "category": "money",
+      "correct": true,
+      "answer": "539.28"
+    },
+    {
+      "id": "money-0159",
+      "category": "money",
+      "correct": true,
+      "answer": "182.69"
+    },
+    {
+      "id": "money-0160",
+      "category": "money",
+      "correct": true,
+      "answer": "56.58"
+    },
+    {
+      "id": "money-0161",
+      "category": "money",
+      "correct": true,
+      "answer": "22.39,22.39,22.38,22.38,22.38"
+    },
+    {
+      "id": "money-0162",
+      "category": "money",
+      "correct": true,
+      "answer": "646.279"
+    },
+    {
+      "id": "money-0163",
+      "category": "money",
+      "correct": true,
+      "answer": "412.65"
+    },
+    {
+      "id": "money-0164",
+      "category": "money",
+      "correct": true,
+      "answer": "821.98"
+    },
+    {
+      "id": "money-0165",
+      "category": "money",
+      "correct": true,
+      "answer": "239.00"
+    },
+    {
+      "id": "money-0166",
+      "category": "money",
+      "correct": true,
+      "answer": "171"
+    },
+    {
+      "id": "money-0167",
+      "category": "money",
+      "correct": true,
+      "answer": "95.62"
+    },
+    {
+      "id": "money-0168",
+      "category": "money",
+      "correct": true,
+      "answer": "8.17,8.17,8.16,8.16"
+    },
+    {
+      "id": "money-0169",
+      "category": "money",
+      "correct": true,
+      "answer": "877.68"
+    },
+    {
+      "id": "money-0170",
+      "category": "money",
+      "correct": true,
+      "answer": "206.09"
+    },
+    {
+      "id": "money-0171",
+      "category": "money",
+      "correct": true,
+      "answer": "328.69"
+    },
+    {
+      "id": "money-0172",
+      "category": "money",
+      "correct": true,
+      "answer": "207.57"
+    },
+    {
+      "id": "money-0173",
+      "category": "money",
+      "correct": true,
+      "answer": "112.37"
+    },
+    {
+      "id": "money-0174",
+      "category": "money",
+      "correct": true,
+      "answer": "212.21"
+    },
+    {
+      "id": "money-0175",
+      "category": "money",
+      "correct": true,
+      "answer": "78.54,78.54,78.54,78.54,78.54,78.54,78.54"
+    },
+    {
+      "id": "money-0176",
+      "category": "money",
+      "correct": true,
+      "answer": "94.19"
+    },
+    {
+      "id": "money-0177",
+      "category": "money",
+      "correct": true,
+      "answer": "340.07"
+    },
+    {
+      "id": "money-0178",
+      "category": "money",
+      "correct": true,
+      "answer": "98"
+    },
+    {
+      "id": "money-0179",
+      "category": "money",
+      "correct": true,
+      "answer": "322.07"
+    },
+    {
+      "id": "money-0180",
+      "category": "money",
+      "correct": true,
+      "answer": "235.76"
+    },
+    {
+      "id": "money-0181",
+      "category": "money",
+      "correct": true,
+      "answer": "177.27"
+    },
+    {
+      "id": "money-0182",
+      "category": "money",
+      "correct": true,
+      "answer": "129.25,129.25,129.25"
+    },
+    {
+      "id": "money-0183",
+      "category": "money",
+      "correct": true,
+      "answer": "3308.81"
+    },
+    {
+      "id": "money-0184",
+      "category": "money",
+      "correct": true,
+      "answer": "665.08"
+    },
+    {
+      "id": "money-0185",
+      "category": "money",
+      "correct": true,
+      "answer": "319.39"
+    },
+    {
+      "id": "money-0186",
+      "category": "money",
+      "correct": true,
+      "answer": "547.41"
+    },
+    {
+      "id": "money-0187",
+      "category": "money",
+      "correct": true,
+      "answer": "267.09"
+    },
+    {
+      "id": "money-0188",
+      "category": "money",
+      "correct": true,
+      "answer": "349.45"
+    },
+    {
+      "id": "money-0189",
+      "category": "money",
+      "correct": true,
+      "answer": "2,2,2,2,1,1,1"
+    },
+    {
+      "id": "money-0190",
+      "category": "money",
+      "correct": true,
+      "answer": "240.83"
+    },
+    {
+      "id": "money-0191",
+      "category": "money",
+      "correct": true,
+      "answer": "630.49"
+    },
+    {
+      "id": "money-0192",
+      "category": "money",
+      "correct": true,
+      "answer": "852.82"
+    },
+    {
+      "id": "money-0193",
+      "category": "money",
+      "correct": true,
+      "answer": "97.72"
+    },
+    {
+      "id": "money-0194",
+      "category": "money",
+      "correct": true,
+      "answer": "84.68"
+    },
+    {
+      "id": "money-0195",
+      "category": "money",
+      "correct": true,
+      "answer": "625.91"
+    },
+    {
+      "id": "money-0196",
+      "category": "money",
+      "correct": true,
+      "answer": "82,82,82,82,82,82,82"
+    },
+    {
+      "id": "money-0197",
+      "category": "money",
+      "correct": true,
+      "answer": "3637.01"
+    },
+    {
+      "id": "money-0198",
+      "category": "money",
+      "correct": true,
+      "answer": "810.74"
+    },
+    {
+      "id": "money-0199",
+      "category": "money",
+      "correct": true,
+      "answer": "605.46"
+    },
+    {
+      "id": "money-0200",
+      "category": "money",
+      "correct": true,
+      "answer": "773.67"
+    },
+    {
+      "id": "money-0201",
+      "category": "money",
+      "correct": true,
+      "answer": "297.19"
+    },
+    {
+      "id": "money-0202",
+      "category": "money",
+      "correct": true,
+      "answer": "81"
+    },
+    {
+      "id": "money-0203",
+      "category": "money",
+      "correct": true,
+      "answer": "38.08,38.08,38.08,38.07,38.07,38.07"
+    },
+    {
+      "id": "money-0204",
+      "category": "money",
+      "correct": true,
+      "answer": "106.55"
+    },
+    {
+      "id": "money-0205",
+      "category": "money",
+      "correct": true,
+      "answer": "304.67"
+    },
+    {
+      "id": "money-0206",
+      "category": "money",
+      "correct": true,
+      "answer": "310.34"
+    },
+    {
+      "id": "money-0207",
+      "category": "money",
+      "correct": true,
+      "answer": "132.60"
+    },
+    {
+      "id": "money-0208",
+      "category": "money",
+      "correct": true,
+      "answer": "142.84"
+    },
+    {
+      "id": "money-0209",
+      "category": "money",
+      "correct": true,
+      "answer": "214.82"
+    },
+    {
+      "id": "money-0210",
+      "category": "money",
+      "correct": true,
+      "answer": "165.65,165.64,165.64"
+    },
+    {
+      "id": "money-0211",
+      "category": "money",
+      "correct": true,
+      "answer": "43.11"
+    },
+    {
+      "id": "money-0212",
+      "category": "money",
+      "correct": true,
+      "answer": "502.45"
+    },
+    {
+      "id": "money-0213",
+      "category": "money",
+      "correct": true,
+      "answer": "617.23"
+    },
+    {
+      "id": "money-0214",
+      "category": "money",
+      "correct": true,
+      "answer": "623.61"
+    },
+    {
+      "id": "money-0215",
+      "category": "money",
+      "correct": true,
+      "answer": "142.38"
+    },
+    {
+      "id": "money-0216",
+      "category": "money",
+      "correct": true,
+      "answer": "486.66"
+    },
+    {
+      "id": "money-0217",
+      "category": "money",
+      "correct": true,
+      "answer": "32.547,32.547,32.547,32.547,32.547,32.547,32.547,32.546"
+    },
+    {
+      "id": "money-0218",
+      "category": "money",
+      "correct": true,
+      "answer": "246.42"
+    },
+    {
+      "id": "money-0219",
+      "category": "money",
+      "correct": true,
+      "answer": "575.10"
+    },
+    {
+      "id": "money-0220",
+      "category": "money",
+      "correct": true,
+      "answer": "682.63"
+    },
+    {
+      "id": "money-0221",
+      "category": "money",
+      "correct": true,
+      "answer": "126.65"
+    },
+    {
+      "id": "money-0222",
+      "category": "money",
+      "correct": true,
+      "answer": "202.29"
+    },
+    {
+      "id": "money-0223",
+      "category": "money",
+      "correct": true,
+      "answer": "22.80"
+    },
+    {
+      "id": "money-0224",
+      "category": "money",
+      "correct": true,
+      "answer": "30,30,29,29,29"
+    },
+    {
+      "id": "money-0225",
+      "category": "money",
+      "correct": true,
+      "answer": "425.53"
+    },
+    {
+      "id": "money-0226",
+      "category": "money",
+      "correct": true,
+      "answer": "712.29"
+    },
+    {
+      "id": "money-0227",
+      "category": "money",
+      "correct": true,
+      "answer": "612.99"
+    },
+    {
+      "id": "money-0228",
+      "category": "money",
+      "correct": true,
+      "answer": "725.18"
+    },
+    {
+      "id": "money-0229",
+      "category": "money",
+      "correct": true,
+      "answer": "126.28"
+    },
+    {
+      "id": "money-0230",
+      "category": "money",
+      "correct": true,
+      "answer": "706.45"
+    },
+    {
+      "id": "money-0231",
+      "category": "money",
+      "correct": true,
+      "answer": "36.30,36.30,36.30,36.30,36.29,36.29"
+    },
+    {
+      "id": "money-0232",
+      "category": "money",
+      "correct": true,
+      "answer": "59.04"
+    },
+    {
+      "id": "money-0233",
+      "category": "money",
+      "correct": true,
+      "answer": "756.33"
+    },
+    {
+      "id": "money-0234",
+      "category": "money",
+      "correct": true,
+      "answer": "192.21"
+    },
+    {
+      "id": "money-0235",
+      "category": "money",
+      "correct": true,
+      "answer": "445.80"
+    },
+    {
+      "id": "money-0236",
+      "category": "money",
+      "correct": true,
+      "answer": "117.964"
+    },
+    {
+      "id": "money-0237",
+      "category": "money",
+      "correct": true,
+      "answer": "264.28"
+    },
+    {
+      "id": "money-0238",
+      "category": "money",
+      "correct": true,
+      "answer": "171.621,171.621,171.621,171.621,171.620"
+    },
+    {
+      "id": "money-0239",
+      "category": "money",
+      "correct": true,
+      "answer": "161.76"
+    },
+    {
+      "id": "money-0240",
+      "category": "money",
+      "correct": true,
+      "answer": "695.69"
+    },
+    {
+      "id": "money-0241",
+      "category": "money",
+      "correct": true,
+      "answer": "293.53"
+    },
+    {
+      "id": "money-0242",
+      "category": "money",
+      "correct": true,
+      "answer": "507.39"
+    },
+    {
+      "id": "money-0243",
+      "category": "money",
+      "correct": true,
+      "answer": "97.71"
+    },
+    {
+      "id": "money-0244",
+      "category": "money",
+      "correct": true,
+      "answer": "367.26"
+    },
+    {
+      "id": "money-0245",
+      "category": "money",
+      "correct": true,
+      "answer": "79.51,79.51,79.51,79.50,79.50,79.50,79.50,79.50"
+    },
+    {
+      "id": "money-0246",
+      "category": "money",
+      "correct": true,
+      "answer": "145.26"
+    },
+    {
+      "id": "money-0247",
+      "category": "money",
+      "correct": true,
+      "answer": "702.79"
+    },
+    {
+      "id": "money-0248",
+      "category": "money",
+      "correct": true,
+      "answer": "938.11"
+    },
+    {
+      "id": "money-0249",
+      "category": "money",
+      "correct": true,
+      "answer": "392.187"
+    },
+    {
+      "id": "money-0250",
+      "category": "money",
+      "correct": true,
+      "answer": "65.68"
+    },
+    {
+      "id": "dates-0001",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-23"
+    },
+    {
+      "id": "dates-0002",
+      "category": "dates",
+      "correct": true,
+      "answer": "9"
+    },
+    {
+      "id": "dates-0003",
+      "category": "dates",
+      "correct": true,
+      "answer": "2028-07-21"
+    },
+    {
+      "id": "dates-0004",
+      "category": "dates",
+      "correct": true,
+      "answer": "449"
+    },
+    {
+      "id": "dates-0005",
+      "category": "dates",
+      "correct": true,
+      "answer": "Saturday"
+    },
+    {
+      "id": "dates-0006",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-11-16T03:30:00+09:00"
+    },
+    {
+      "id": "dates-0007",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-08-11"
+    },
+    {
+      "id": "dates-0008",
+      "category": "dates",
+      "correct": true,
+      "answer": "97"
+    },
+    {
+      "id": "dates-0009",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-08-31"
+    },
+    {
+      "id": "dates-0010",
+      "category": "dates",
+      "correct": true,
+      "answer": "405"
+    },
+    {
+      "id": "dates-0011",
+      "category": "dates",
+      "correct": true,
+      "answer": "Saturday"
+    },
+    {
+      "id": "dates-0012",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-04-17T19:50:00+02:00"
+    },
+    {
+      "id": "dates-0013",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-04-14"
+    },
+    {
+      "id": "dates-0014",
+      "category": "dates",
+      "correct": true,
+      "answer": "46"
+    },
+    {
+      "id": "dates-0015",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-03-29"
+    },
+    {
+      "id": "dates-0016",
+      "category": "dates",
+      "correct": true,
+      "answer": "-214"
+    },
+    {
+      "id": "dates-0017",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0018",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-10-25T16:05:00+00:00"
+    },
+    {
+      "id": "dates-0019",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-07-03"
+    },
+    {
+      "id": "dates-0020",
+      "category": "dates",
+      "correct": true,
+      "answer": "40"
+    },
+    {
+      "id": "dates-0021",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-28"
+    },
+    {
+      "id": "dates-0022",
+      "category": "dates",
+      "correct": true,
+      "answer": "-75"
+    },
+    {
+      "id": "dates-0023",
+      "category": "dates",
+      "correct": true,
+      "answer": "Tuesday"
+    },
+    {
+      "id": "dates-0024",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-20T01:10:00+09:00"
+    },
+    {
+      "id": "dates-0025",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-10-28"
+    },
+    {
+      "id": "dates-0026",
+      "category": "dates",
+      "correct": true,
+      "answer": "66"
+    },
+    {
+      "id": "dates-0027",
+      "category": "dates",
+      "correct": true,
+      "answer": "2029-03-31"
+    },
+    {
+      "id": "dates-0028",
+      "category": "dates",
+      "correct": true,
+      "answer": "575"
+    },
+    {
+      "id": "dates-0029",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0030",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-01-04T04:55:00-03:00"
+    },
+    {
+      "id": "dates-0031",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-09-01"
+    },
+    {
+      "id": "dates-0032",
+      "category": "dates",
+      "correct": true,
+      "answer": "72"
+    },
+    {
+      "id": "dates-0033",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-07"
+    },
+    {
+      "id": "dates-0034",
+      "category": "dates",
+      "correct": true,
+      "answer": "703"
+    },
+    {
+      "id": "dates-0035",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0036",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-01-18T06:40:00+05:30"
+    },
+    {
+      "id": "dates-0037",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-12-11"
+    },
+    {
+      "id": "dates-0038",
+      "category": "dates",
+      "correct": true,
+      "answer": "78"
+    },
+    {
+      "id": "dates-0039",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-03-21"
+    },
+    {
+      "id": "dates-0040",
+      "category": "dates",
+      "correct": true,
+      "answer": "339"
+    },
+    {
+      "id": "dates-0041",
+      "category": "dates",
+      "correct": true,
+      "answer": "Saturday"
+    },
+    {
+      "id": "dates-0042",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-08-19T01:35:00+00:00"
+    },
+    {
+      "id": "dates-0043",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-03-10"
+    },
+    {
+      "id": "dates-0044",
+      "category": "dates",
+      "correct": true,
+      "answer": "83"
+    },
+    {
+      "id": "dates-0045",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-12-31"
+    },
+    {
+      "id": "dates-0046",
+      "category": "dates",
+      "correct": true,
+      "answer": "-35"
+    },
+    {
+      "id": "dates-0047",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0048",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-07-20T11:10:00+02:00"
+    },
+    {
+      "id": "dates-0049",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-11"
+    },
+    {
+      "id": "dates-0050",
+      "category": "dates",
+      "correct": true,
+      "answer": "95"
+    },
+    {
+      "id": "dates-0051",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-12-31"
+    },
+    {
+      "id": "dates-0052",
+      "category": "dates",
+      "correct": true,
+      "answer": "98"
+    },
+    {
+      "id": "dates-0053",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0054",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-03-31T03:45:00+05:30"
+    },
+    {
+      "id": "dates-0055",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-08-16"
+    },
+    {
+      "id": "dates-0056",
+      "category": "dates",
+      "correct": true,
+      "answer": "77"
+    },
+    {
+      "id": "dates-0057",
+      "category": "dates",
+      "correct": true,
+      "answer": "2028-01-05"
+    },
+    {
+      "id": "dates-0058",
+      "category": "dates",
+      "correct": true,
+      "answer": "-202"
+    },
+    {
+      "id": "dates-0059",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0060",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-09T08:00:00-08:00"
+    },
+    {
+      "id": "dates-0061",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-08-20"
+    },
+    {
+      "id": "dates-0062",
+      "category": "dates",
+      "correct": true,
+      "answer": "51"
+    },
+    {
+      "id": "dates-0063",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-28"
+    },
+    {
+      "id": "dates-0064",
+      "category": "dates",
+      "correct": true,
+      "answer": "-271"
+    },
+    {
+      "id": "dates-0065",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0066",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-05-08T18:35:00-03:00"
+    },
+    {
+      "id": "dates-0067",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-07-02"
+    },
+    {
+      "id": "dates-0068",
+      "category": "dates",
+      "correct": true,
+      "answer": "87"
+    },
+    {
+      "id": "dates-0069",
+      "category": "dates",
+      "correct": true,
+      "answer": "2028-11-20"
+    },
+    {
+      "id": "dates-0070",
+      "category": "dates",
+      "correct": true,
+      "answer": "797"
+    },
+    {
+      "id": "dates-0071",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0072",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-07-25T21:55:00+02:00"
+    },
+    {
+      "id": "dates-0073",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-09-07"
+    },
+    {
+      "id": "dates-0074",
+      "category": "dates",
+      "correct": true,
+      "answer": "71"
+    },
+    {
+      "id": "dates-0075",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-12-31"
+    },
+    {
+      "id": "dates-0076",
+      "category": "dates",
+      "correct": true,
+      "answer": "842"
+    },
+    {
+      "id": "dates-0077",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0078",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-05-29T18:20:00-03:00"
+    },
+    {
+      "id": "dates-0079",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-02"
+    },
+    {
+      "id": "dates-0080",
+      "category": "dates",
+      "correct": true,
+      "answer": "64"
+    },
+    {
+      "id": "dates-0081",
+      "category": "dates",
+      "correct": true,
+      "answer": "2024-04-30"
+    },
+    {
+      "id": "dates-0082",
+      "category": "dates",
+      "correct": true,
+      "answer": "331"
+    },
+    {
+      "id": "dates-0083",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0084",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-27T03:15:00-08:00"
+    },
+    {
+      "id": "dates-0085",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-07-09"
+    },
+    {
+      "id": "dates-0086",
+      "category": "dates",
+      "correct": true,
+      "answer": "21"
+    },
+    {
+      "id": "dates-0087",
+      "category": "dates",
+      "correct": true,
+      "answer": "2028-03-31"
+    },
+    {
+      "id": "dates-0088",
+      "category": "dates",
+      "correct": true,
+      "answer": "177"
+    },
+    {
+      "id": "dates-0089",
+      "category": "dates",
+      "correct": true,
+      "answer": "Saturday"
+    },
+    {
+      "id": "dates-0090",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-08-27T03:00:00+00:00"
+    },
+    {
+      "id": "dates-0091",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-11-26"
+    },
+    {
+      "id": "dates-0092",
+      "category": "dates",
+      "correct": true,
+      "answer": "6"
+    },
+    {
+      "id": "dates-0093",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-01-07"
+    },
+    {
+      "id": "dates-0094",
+      "category": "dates",
+      "correct": true,
+      "answer": "-381"
+    },
+    {
+      "id": "dates-0095",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0096",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-03-22T11:15:00-04:00"
+    },
+    {
+      "id": "dates-0097",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-11-12"
+    },
+    {
+      "id": "dates-0098",
+      "category": "dates",
+      "correct": true,
+      "answer": "73"
+    },
+    {
+      "id": "dates-0099",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-07-31"
+    },
+    {
+      "id": "dates-0100",
+      "category": "dates",
+      "correct": true,
+      "answer": "15"
+    },
+    {
+      "id": "dates-0101",
+      "category": "dates",
+      "correct": true,
+      "answer": "Tuesday"
+    },
+    {
+      "id": "dates-0102",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-18T08:25:00+10:00"
+    },
+    {
+      "id": "dates-0103",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-01-04"
+    },
+    {
+      "id": "dates-0104",
+      "category": "dates",
+      "correct": true,
+      "answer": "20"
+    },
+    {
+      "id": "dates-0105",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-04-29"
+    },
+    {
+      "id": "dates-0106",
+      "category": "dates",
+      "correct": true,
+      "answer": "-335"
+    },
+    {
+      "id": "dates-0107",
+      "category": "dates",
+      "correct": true,
+      "answer": "Wednesday"
+    },
+    {
+      "id": "dates-0108",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-04-02T15:30:00+11:00"
+    },
+    {
+      "id": "dates-0109",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-22"
+    },
+    {
+      "id": "dates-0110",
+      "category": "dates",
+      "correct": true,
+      "answer": "56"
+    },
+    {
+      "id": "dates-0111",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-01-31"
+    },
+    {
+      "id": "dates-0112",
+      "category": "dates",
+      "correct": true,
+      "answer": "-197"
+    },
+    {
+      "id": "dates-0113",
+      "category": "dates",
+      "correct": true,
+      "answer": "Saturday"
+    },
+    {
+      "id": "dates-0114",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-10-29T05:55:00+01:00"
+    },
+    {
+      "id": "dates-0115",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-24"
+    },
+    {
+      "id": "dates-0116",
+      "category": "dates",
+      "correct": true,
+      "answer": "12"
+    },
+    {
+      "id": "dates-0117",
+      "category": "dates",
+      "correct": true,
+      "answer": "2029-11-07"
+    },
+    {
+      "id": "dates-0118",
+      "category": "dates",
+      "correct": true,
+      "answer": "-358"
+    },
+    {
+      "id": "dates-0119",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0120",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-03T10:30:00-04:00"
+    },
+    {
+      "id": "dates-0121",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-12-26"
+    },
+    {
+      "id": "dates-0122",
+      "category": "dates",
+      "correct": true,
+      "answer": "36"
+    },
+    {
+      "id": "dates-0123",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-23"
+    },
+    {
+      "id": "dates-0124",
+      "category": "dates",
+      "correct": true,
+      "answer": "-355"
+    },
+    {
+      "id": "dates-0125",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0126",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-10-14T16:10:00+01:00"
+    },
+    {
+      "id": "dates-0127",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-01-29"
+    },
+    {
+      "id": "dates-0128",
+      "category": "dates",
+      "correct": true,
+      "answer": "13"
+    },
+    {
+      "id": "dates-0129",
+      "category": "dates",
+      "correct": true,
+      "answer": "2024-07-31"
+    },
+    {
+      "id": "dates-0130",
+      "category": "dates",
+      "correct": true,
+      "answer": "817"
+    },
+    {
+      "id": "dates-0131",
+      "category": "dates",
+      "correct": true,
+      "answer": "Sunday"
+    },
+    {
+      "id": "dates-0132",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-09-17T03:20:00-03:00"
+    },
+    {
+      "id": "dates-0133",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-11-16"
+    },
+    {
+      "id": "dates-0134",
+      "category": "dates",
+      "correct": true,
+      "answer": "37"
+    },
+    {
+      "id": "dates-0135",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-03-31"
+    },
+    {
+      "id": "dates-0136",
+      "category": "dates",
+      "correct": true,
+      "answer": "789"
+    },
+    {
+      "id": "dates-0137",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0138",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-12T17:45:00-05:00"
+    },
+    {
+      "id": "dates-0139",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-01"
+    },
+    {
+      "id": "dates-0140",
+      "category": "dates",
+      "correct": true,
+      "answer": "30"
+    },
+    {
+      "id": "dates-0141",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-12-07"
+    },
+    {
+      "id": "dates-0142",
+      "category": "dates",
+      "correct": true,
+      "answer": "348"
+    },
+    {
+      "id": "dates-0143",
+      "category": "dates",
+      "correct": true,
+      "answer": "Wednesday"
+    },
+    {
+      "id": "dates-0144",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-07T23:55:00+00:00"
+    },
+    {
+      "id": "dates-0145",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-09"
+    },
+    {
+      "id": "dates-0146",
+      "category": "dates",
+      "correct": true,
+      "answer": "30"
+    },
+    {
+      "id": "dates-0147",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-28"
+    },
+    {
+      "id": "dates-0148",
+      "category": "dates",
+      "correct": true,
+      "answer": "-254"
+    },
+    {
+      "id": "dates-0149",
+      "category": "dates",
+      "correct": true,
+      "answer": "Tuesday"
+    },
+    {
+      "id": "dates-0150",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-05-25T23:55:00+01:00"
+    },
+    {
+      "id": "dates-0151",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-10"
+    },
+    {
+      "id": "dates-0152",
+      "category": "dates",
+      "correct": true,
+      "answer": "93"
+    },
+    {
+      "id": "dates-0153",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-06-07"
+    },
+    {
+      "id": "dates-0154",
+      "category": "dates",
+      "correct": true,
+      "answer": "160"
+    },
+    {
+      "id": "dates-0155",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0156",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-08T09:40:00-03:00"
+    },
+    {
+      "id": "dates-0157",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-02-06"
+    },
+    {
+      "id": "dates-0158",
+      "category": "dates",
+      "correct": true,
+      "answer": "32"
+    },
+    {
+      "id": "dates-0159",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-10-21"
+    },
+    {
+      "id": "dates-0160",
+      "category": "dates",
+      "correct": true,
+      "answer": "273"
+    },
+    {
+      "id": "dates-0161",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0162",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-01-03T12:55:00+09:00"
+    },
+    {
+      "id": "dates-0163",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-04-27"
+    },
+    {
+      "id": "dates-0164",
+      "category": "dates",
+      "correct": true,
+      "answer": "84"
+    },
+    {
+      "id": "dates-0165",
+      "category": "dates",
+      "correct": true,
+      "answer": "2029-11-29"
+    },
+    {
+      "id": "dates-0166",
+      "category": "dates",
+      "correct": true,
+      "answer": "437"
+    },
+    {
+      "id": "dates-0167",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0168",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-06-28T11:35:00+01:00"
+    },
+    {
+      "id": "dates-0169",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-12-14"
+    },
+    {
+      "id": "dates-0170",
+      "category": "dates",
+      "correct": true,
+      "answer": "73"
+    },
+    {
+      "id": "dates-0171",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-07"
+    },
+    {
+      "id": "dates-0172",
+      "category": "dates",
+      "correct": true,
+      "answer": "-245"
+    },
+    {
+      "id": "dates-0173",
+      "category": "dates",
+      "correct": true,
+      "answer": "Sunday"
+    },
+    {
+      "id": "dates-0174",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-04-26T21:05:00-04:00"
+    },
+    {
+      "id": "dates-0175",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-02-20"
+    },
+    {
+      "id": "dates-0176",
+      "category": "dates",
+      "correct": true,
+      "answer": "61"
+    },
+    {
+      "id": "dates-0177",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-20"
+    },
+    {
+      "id": "dates-0178",
+      "category": "dates",
+      "correct": true,
+      "answer": "444"
+    },
+    {
+      "id": "dates-0179",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0180",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-05-30T21:05:00-03:00"
+    },
+    {
+      "id": "dates-0181",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-01"
+    },
+    {
+      "id": "dates-0182",
+      "category": "dates",
+      "correct": true,
+      "answer": "28"
+    },
+    {
+      "id": "dates-0183",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-04-27"
+    },
+    {
+      "id": "dates-0184",
+      "category": "dates",
+      "correct": true,
+      "answer": "237"
+    },
+    {
+      "id": "dates-0185",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0186",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-03-16T13:30:00+01:00"
+    },
+    {
+      "id": "dates-0187",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-04-07"
+    },
+    {
+      "id": "dates-0188",
+      "category": "dates",
+      "correct": true,
+      "answer": "19"
+    },
+    {
+      "id": "dates-0189",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-03-21"
+    },
+    {
+      "id": "dates-0190",
+      "category": "dates",
+      "correct": true,
+      "answer": "-218"
+    },
+    {
+      "id": "dates-0191",
+      "category": "dates",
+      "correct": true,
+      "answer": "Monday"
+    },
+    {
+      "id": "dates-0192",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-08-25T14:30:00+02:00"
+    },
+    {
+      "id": "dates-0193",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-01-06"
+    },
+    {
+      "id": "dates-0194",
+      "category": "dates",
+      "correct": true,
+      "answer": "32"
+    },
+    {
+      "id": "dates-0195",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-09-29"
+    },
+    {
+      "id": "dates-0196",
+      "category": "dates",
+      "correct": true,
+      "answer": "-101"
+    },
+    {
+      "id": "dates-0197",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0198",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-07-13T06:00:00+09:00"
+    },
+    {
+      "id": "dates-0199",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-08-20"
+    },
+    {
+      "id": "dates-0200",
+      "category": "dates",
+      "correct": true,
+      "answer": "78"
+    },
+    {
+      "id": "dates-0201",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-04-29"
+    },
+    {
+      "id": "dates-0202",
+      "category": "dates",
+      "correct": true,
+      "answer": "59"
+    },
+    {
+      "id": "dates-0203",
+      "category": "dates",
+      "correct": true,
+      "answer": "Wednesday"
+    },
+    {
+      "id": "dates-0204",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-10-24T15:50:00+02:00"
+    },
+    {
+      "id": "dates-0205",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-05-24"
+    },
+    {
+      "id": "dates-0206",
+      "category": "dates",
+      "correct": true,
+      "answer": "20"
+    },
+    {
+      "id": "dates-0207",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-11-07"
+    },
+    {
+      "id": "dates-0208",
+      "category": "dates",
+      "correct": true,
+      "answer": "127"
+    },
+    {
+      "id": "dates-0209",
+      "category": "dates",
+      "correct": true,
+      "answer": "Wednesday"
+    },
+    {
+      "id": "dates-0210",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-10-13T11:50:00+01:00"
+    },
+    {
+      "id": "dates-0211",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-07-13"
+    },
+    {
+      "id": "dates-0212",
+      "category": "dates",
+      "correct": true,
+      "answer": "57"
+    },
+    {
+      "id": "dates-0213",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-03-31"
+    },
+    {
+      "id": "dates-0214",
+      "category": "dates",
+      "correct": true,
+      "answer": "176"
+    },
+    {
+      "id": "dates-0215",
+      "category": "dates",
+      "correct": true,
+      "answer": "Thursday"
+    },
+    {
+      "id": "dates-0216",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-05-04T09:45:00+10:00"
+    },
+    {
+      "id": "dates-0217",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-12-12"
+    },
+    {
+      "id": "dates-0218",
+      "category": "dates",
+      "correct": true,
+      "answer": "46"
+    },
+    {
+      "id": "dates-0219",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-05-23"
+    },
+    {
+      "id": "dates-0220",
+      "category": "dates",
+      "correct": true,
+      "answer": "714"
+    },
+    {
+      "id": "dates-0221",
+      "category": "dates",
+      "correct": true,
+      "answer": "Tuesday"
+    },
+    {
+      "id": "dates-0222",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-18T10:10:00+00:00"
+    },
+    {
+      "id": "dates-0223",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-02-18"
+    },
+    {
+      "id": "dates-0224",
+      "category": "dates",
+      "correct": true,
+      "answer": "83"
+    },
+    {
+      "id": "dates-0225",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-03-31"
+    },
+    {
+      "id": "dates-0226",
+      "category": "dates",
+      "correct": true,
+      "answer": "217"
+    },
+    {
+      "id": "dates-0227",
+      "category": "dates",
+      "correct": true,
+      "answer": "Wednesday"
+    },
+    {
+      "id": "dates-0228",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-09-06T22:30:00-04:00"
+    },
+    {
+      "id": "dates-0229",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-06-02"
+    },
+    {
+      "id": "dates-0230",
+      "category": "dates",
+      "correct": true,
+      "answer": "36"
+    },
+    {
+      "id": "dates-0231",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-04-30"
+    },
+    {
+      "id": "dates-0232",
+      "category": "dates",
+      "correct": true,
+      "answer": "825"
+    },
+    {
+      "id": "dates-0233",
+      "category": "dates",
+      "correct": true,
+      "answer": "Sunday"
+    },
+    {
+      "id": "dates-0234",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-03-30T12:35:00+01:00"
+    },
+    {
+      "id": "dates-0235",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-08-13"
+    },
+    {
+      "id": "dates-0236",
+      "category": "dates",
+      "correct": true,
+      "answer": "36"
+    },
+    {
+      "id": "dates-0237",
+      "category": "dates",
+      "correct": true,
+      "answer": "2025-06-20"
+    },
+    {
+      "id": "dates-0238",
+      "category": "dates",
+      "correct": true,
+      "answer": "-119"
+    },
+    {
+      "id": "dates-0239",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0240",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-16T14:10:00+01:00"
+    },
+    {
+      "id": "dates-0241",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-11-19"
+    },
+    {
+      "id": "dates-0242",
+      "category": "dates",
+      "correct": true,
+      "answer": "85"
+    },
+    {
+      "id": "dates-0243",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-05-31"
+    },
+    {
+      "id": "dates-0244",
+      "category": "dates",
+      "correct": true,
+      "answer": "143"
+    },
+    {
+      "id": "dates-0245",
+      "category": "dates",
+      "correct": true,
+      "answer": "Friday"
+    },
+    {
+      "id": "dates-0246",
+      "category": "dates",
+      "correct": true,
+      "answer": "2027-12-07T03:45:00+01:00"
+    },
+    {
+      "id": "dates-0247",
+      "category": "dates",
+      "correct": true,
+      "answer": "2026-04-27"
+    },
+    {
+      "id": "dates-0248",
+      "category": "dates",
+      "correct": true,
+      "answer": "63"
+    },
+    {
+      "id": "dates-0249",
+      "category": "dates",
+      "correct": true,
+      "answer": "2028-04-19"
+    },
+    {
+      "id": "dates-0250",
+      "category": "dates",
+      "correct": true,
+      "answer": "-218"
+    },
+    {
+      "id": "finance-0001",
+      "category": "finance",
+      "correct": true,
+      "answer": "2026.22"
+    },
+    {
+      "id": "finance-0002",
+      "category": "finance",
+      "correct": true,
+      "answer": "38838.55"
+    },
+    {
+      "id": "finance-0003",
+      "category": "finance",
+      "correct": true,
+      "answer": "37.93"
+    },
+    {
+      "id": "finance-0004",
+      "category": "finance",
+      "correct": true,
+      "answer": "3.0416"
+    },
+    {
+      "id": "finance-0005",
+      "category": "finance",
+      "correct": true,
+      "answer": "65773.53"
+    },
+    {
+      "id": "finance-0006",
+      "category": "finance",
+      "correct": true,
+      "answer": "181.13"
+    },
+    {
+      "id": "finance-0007",
+      "category": "finance",
+      "correct": true,
+      "answer": "36863.33"
+    },
+    {
+      "id": "finance-0008",
+      "category": "finance",
+      "correct": true,
+      "answer": "98726.80"
+    },
+    {
+      "id": "finance-0009",
+      "category": "finance",
+      "correct": true,
+      "answer": "107.15"
+    },
+    {
+      "id": "finance-0010",
+      "category": "finance",
+      "correct": true,
+      "answer": "28.1980"
+    },
+    {
+      "id": "finance-0011",
+      "category": "finance",
+      "correct": true,
+      "answer": "256894.13"
+    },
+    {
+      "id": "finance-0012",
+      "category": "finance",
+      "correct": true,
+      "answer": "103842.56"
+    },
+    {
+      "id": "finance-0013",
+      "category": "finance",
+      "correct": true,
+      "answer": "610.17"
+    },
+    {
+      "id": "finance-0014",
+      "category": "finance",
+      "correct": true,
+      "answer": "14435.58"
+    },
+    {
+      "id": "finance-0015",
+      "category": "finance",
+      "correct": true,
+      "answer": "110.30"
+    },
+    {
+      "id": "finance-0016",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.7164"
+    },
+    {
+      "id": "finance-0017",
+      "category": "finance",
+      "correct": true,
+      "answer": "92241.32"
+    },
+    {
+      "id": "finance-0018",
+      "category": "finance",
+      "correct": true,
+      "answer": "4417.93"
+    },
+    {
+      "id": "finance-0019",
+      "category": "finance",
+      "correct": true,
+      "answer": "1753.76"
+    },
+    {
+      "id": "finance-0020",
+      "category": "finance",
+      "correct": true,
+      "answer": "8695.84"
+    },
+    {
+      "id": "finance-0021",
+      "category": "finance",
+      "correct": true,
+      "answer": "87.89"
+    },
+    {
+      "id": "finance-0022",
+      "category": "finance",
+      "correct": true,
+      "answer": "12.7475"
+    },
+    {
+      "id": "finance-0023",
+      "category": "finance",
+      "correct": true,
+      "answer": "221531.28"
+    },
+    {
+      "id": "finance-0024",
+      "category": "finance",
+      "correct": true,
+      "answer": "101588.60"
+    },
+    {
+      "id": "finance-0025",
+      "category": "finance",
+      "correct": true,
+      "answer": "37.62"
+    },
+    {
+      "id": "finance-0026",
+      "category": "finance",
+      "correct": true,
+      "answer": "5847.58"
+    },
+    {
+      "id": "finance-0027",
+      "category": "finance",
+      "correct": true,
+      "answer": "-23.14"
+    },
+    {
+      "id": "finance-0028",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.1831"
+    },
+    {
+      "id": "finance-0029",
+      "category": "finance",
+      "correct": true,
+      "answer": "8027.95"
+    },
+    {
+      "id": "finance-0030",
+      "category": "finance",
+      "correct": true,
+      "answer": "1449.76"
+    },
+    {
+      "id": "finance-0031",
+      "category": "finance",
+      "correct": true,
+      "answer": "6664.22"
+    },
+    {
+      "id": "finance-0032",
+      "category": "finance",
+      "correct": true,
+      "answer": "59632.72"
+    },
+    {
+      "id": "finance-0033",
+      "category": "finance",
+      "correct": true,
+      "answer": "-68.14"
+    },
+    {
+      "id": "finance-0034",
+      "category": "finance",
+      "correct": true,
+      "answer": "4.5940"
+    },
+    {
+      "id": "finance-0035",
+      "category": "finance",
+      "correct": true,
+      "answer": "334884.44"
+    },
+    {
+      "id": "finance-0036",
+      "category": "finance",
+      "correct": true,
+      "answer": "211.64"
+    },
+    {
+      "id": "finance-0037",
+      "category": "finance",
+      "correct": true,
+      "answer": "6906.36"
+    },
+    {
+      "id": "finance-0038",
+      "category": "finance",
+      "correct": true,
+      "answer": "43087.16"
+    },
+    {
+      "id": "finance-0039",
+      "category": "finance",
+      "correct": true,
+      "answer": "-4.31"
+    },
+    {
+      "id": "finance-0040",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.3705"
+    },
+    {
+      "id": "finance-0041",
+      "category": "finance",
+      "correct": true,
+      "answer": "123803.54"
+    },
+    {
+      "id": "finance-0042",
+      "category": "finance",
+      "correct": true,
+      "answer": "951.45"
+    },
+    {
+      "id": "finance-0043",
+      "category": "finance",
+      "correct": true,
+      "answer": "788.89"
+    },
+    {
+      "id": "finance-0044",
+      "category": "finance",
+      "correct": true,
+      "answer": "15370.66"
+    },
+    {
+      "id": "finance-0045",
+      "category": "finance",
+      "correct": true,
+      "answer": "-0.81"
+    },
+    {
+      "id": "finance-0046",
+      "category": "finance",
+      "correct": true,
+      "answer": "12.7475"
+    },
+    {
+      "id": "finance-0047",
+      "category": "finance",
+      "correct": true,
+      "answer": "123761.78"
+    },
+    {
+      "id": "finance-0048",
+      "category": "finance",
+      "correct": true,
+      "answer": "296.15"
+    },
+    {
+      "id": "finance-0049",
+      "category": "finance",
+      "correct": true,
+      "answer": "130.22"
+    },
+    {
+      "id": "finance-0050",
+      "category": "finance",
+      "correct": true,
+      "answer": "10294.53"
+    },
+    {
+      "id": "finance-0051",
+      "category": "finance",
+      "correct": true,
+      "answer": "-29.43"
+    },
+    {
+      "id": "finance-0052",
+      "category": "finance",
+      "correct": true,
+      "answer": "4.5506"
+    },
+    {
+      "id": "finance-0053",
+      "category": "finance",
+      "correct": true,
+      "answer": "466473.74"
+    },
+    {
+      "id": "finance-0054",
+      "category": "finance",
+      "correct": true,
+      "answer": "105737.19"
+    },
+    {
+      "id": "finance-0055",
+      "category": "finance",
+      "correct": true,
+      "answer": "581.81"
+    },
+    {
+      "id": "finance-0056",
+      "category": "finance",
+      "correct": true,
+      "answer": "181917.62"
+    },
+    {
+      "id": "finance-0057",
+      "category": "finance",
+      "correct": true,
+      "answer": "-23.18"
+    },
+    {
+      "id": "finance-0058",
+      "category": "finance",
+      "correct": true,
+      "answer": "27.3230"
+    },
+    {
+      "id": "finance-0059",
+      "category": "finance",
+      "correct": true,
+      "answer": "34390.98"
+    },
+    {
+      "id": "finance-0060",
+      "category": "finance",
+      "correct": true,
+      "answer": "654.55"
+    },
+    {
+      "id": "finance-0061",
+      "category": "finance",
+      "correct": true,
+      "answer": "14410.58"
+    },
+    {
+      "id": "finance-0062",
+      "category": "finance",
+      "correct": true,
+      "answer": "1289.44"
+    },
+    {
+      "id": "finance-0063",
+      "category": "finance",
+      "correct": true,
+      "answer": "-32.06"
+    },
+    {
+      "id": "finance-0064",
+      "category": "finance",
+      "correct": true,
+      "answer": "12.7475"
+    },
+    {
+      "id": "finance-0065",
+      "category": "finance",
+      "correct": true,
+      "answer": "107949.39"
+    },
+    {
+      "id": "finance-0066",
+      "category": "finance",
+      "correct": true,
+      "answer": "1578.44"
+    },
+    {
+      "id": "finance-0067",
+      "category": "finance",
+      "correct": true,
+      "answer": "318.09"
+    },
+    {
+      "id": "finance-0068",
+      "category": "finance",
+      "correct": true,
+      "answer": "28181.32"
+    },
+    {
+      "id": "finance-0069",
+      "category": "finance",
+      "correct": true,
+      "answer": "-42.49"
+    },
+    {
+      "id": "finance-0070",
+      "category": "finance",
+      "correct": true,
+      "answer": "28.1980"
+    },
+    {
+      "id": "finance-0071",
+      "category": "finance",
+      "correct": true,
+      "answer": "51497.07"
+    },
+    {
+      "id": "finance-0072",
+      "category": "finance",
+      "correct": true,
+      "answer": "93.83"
+    },
+    {
+      "id": "finance-0073",
+      "category": "finance",
+      "correct": true,
+      "answer": "801.20"
+    },
+    {
+      "id": "finance-0074",
+      "category": "finance",
+      "correct": true,
+      "answer": "3740.89"
+    },
+    {
+      "id": "finance-0075",
+      "category": "finance",
+      "correct": true,
+      "answer": "36.98"
+    },
+    {
+      "id": "finance-0076",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.1364"
+    },
+    {
+      "id": "finance-0077",
+      "category": "finance",
+      "correct": true,
+      "answer": "76038.50"
+    },
+    {
+      "id": "finance-0078",
+      "category": "finance",
+      "correct": true,
+      "answer": "5969.29"
+    },
+    {
+      "id": "finance-0079",
+      "category": "finance",
+      "correct": true,
+      "answer": "264.53"
+    },
+    {
+      "id": "finance-0080",
+      "category": "finance",
+      "correct": true,
+      "answer": "17579.06"
+    },
+    {
+      "id": "finance-0081",
+      "category": "finance",
+      "correct": true,
+      "answer": "44.36"
+    },
+    {
+      "id": "finance-0082",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.5618"
+    },
+    {
+      "id": "finance-0083",
+      "category": "finance",
+      "correct": true,
+      "answer": "34515.70"
+    },
+    {
+      "id": "finance-0084",
+      "category": "finance",
+      "correct": true,
+      "answer": "66307.05"
+    },
+    {
+      "id": "finance-0085",
+      "category": "finance",
+      "correct": true,
+      "answer": "372.07"
+    },
+    {
+      "id": "finance-0086",
+      "category": "finance",
+      "correct": true,
+      "answer": "56096.84"
+    },
+    {
+      "id": "finance-0087",
+      "category": "finance",
+      "correct": true,
+      "answer": "-16.47"
+    },
+    {
+      "id": "finance-0088",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.1800"
+    },
+    {
+      "id": "finance-0089",
+      "category": "finance",
+      "correct": true,
+      "answer": "263272.11"
+    },
+    {
+      "id": "finance-0090",
+      "category": "finance",
+      "correct": true,
+      "answer": "304.45"
+    },
+    {
+      "id": "finance-0091",
+      "category": "finance",
+      "correct": true,
+      "answer": "200.17"
+    },
+    {
+      "id": "finance-0092",
+      "category": "finance",
+      "correct": true,
+      "answer": "26558.38"
+    },
+    {
+      "id": "finance-0093",
+      "category": "finance",
+      "correct": true,
+      "answer": "-53.13"
+    },
+    {
+      "id": "finance-0094",
+      "category": "finance",
+      "correct": true,
+      "answer": "18.8100"
+    },
+    {
+      "id": "finance-0095",
+      "category": "finance",
+      "correct": true,
+      "answer": "260656.11"
+    },
+    {
+      "id": "finance-0096",
+      "category": "finance",
+      "correct": true,
+      "answer": "479.00"
+    },
+    {
+      "id": "finance-0097",
+      "category": "finance",
+      "correct": true,
+      "answer": "6266.67"
+    },
+    {
+      "id": "finance-0098",
+      "category": "finance",
+      "correct": true,
+      "answer": "8476.43"
+    },
+    {
+      "id": "finance-0099",
+      "category": "finance",
+      "correct": true,
+      "answer": "83.09"
+    },
+    {
+      "id": "finance-0100",
+      "category": "finance",
+      "correct": true,
+      "answer": "26.4500"
+    },
+    {
+      "id": "finance-0101",
+      "category": "finance",
+      "correct": true,
+      "answer": "149590.00"
+    },
+    {
+      "id": "finance-0102",
+      "category": "finance",
+      "correct": true,
+      "answer": "48852.28"
+    },
+    {
+      "id": "finance-0103",
+      "category": "finance",
+      "correct": true,
+      "answer": "12553.20"
+    },
+    {
+      "id": "finance-0104",
+      "category": "finance",
+      "correct": true,
+      "answer": "88031.18"
+    },
+    {
+      "id": "finance-0105",
+      "category": "finance",
+      "correct": true,
+      "answer": "74.22"
+    },
+    {
+      "id": "finance-0106",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.1678"
+    },
+    {
+      "id": "finance-0107",
+      "category": "finance",
+      "correct": true,
+      "answer": "135231.64"
+    },
+    {
+      "id": "finance-0108",
+      "category": "finance",
+      "correct": true,
+      "answer": "22959.35"
+    },
+    {
+      "id": "finance-0109",
+      "category": "finance",
+      "correct": true,
+      "answer": "4704.91"
+    },
+    {
+      "id": "finance-0110",
+      "category": "finance",
+      "correct": true,
+      "answer": "21413.15"
+    },
+    {
+      "id": "finance-0111",
+      "category": "finance",
+      "correct": true,
+      "answer": "64.57"
+    },
+    {
+      "id": "finance-0112",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.4604"
+    },
+    {
+      "id": "finance-0113",
+      "category": "finance",
+      "correct": true,
+      "answer": "182279.90"
+    },
+    {
+      "id": "finance-0114",
+      "category": "finance",
+      "correct": true,
+      "answer": "42131.20"
+    },
+    {
+      "id": "finance-0115",
+      "category": "finance",
+      "correct": true,
+      "answer": "722.22"
+    },
+    {
+      "id": "finance-0116",
+      "category": "finance",
+      "correct": true,
+      "answer": "24893.94"
+    },
+    {
+      "id": "finance-0117",
+      "category": "finance",
+      "correct": true,
+      "answer": "111.54"
+    },
+    {
+      "id": "finance-0118",
+      "category": "finance",
+      "correct": true,
+      "answer": "28.2633"
+    },
+    {
+      "id": "finance-0119",
+      "category": "finance",
+      "correct": true,
+      "answer": "198956.88"
+    },
+    {
+      "id": "finance-0120",
+      "category": "finance",
+      "correct": true,
+      "answer": "2808.20"
+    },
+    {
+      "id": "finance-0121",
+      "category": "finance",
+      "correct": true,
+      "answer": "5133.29"
+    },
+    {
+      "id": "finance-0122",
+      "category": "finance",
+      "correct": true,
+      "answer": "34258.63"
+    },
+    {
+      "id": "finance-0123",
+      "category": "finance",
+      "correct": true,
+      "answer": "92.89"
+    },
+    {
+      "id": "finance-0124",
+      "category": "finance",
+      "correct": true,
+      "answer": "18.8100"
+    },
+    {
+      "id": "finance-0125",
+      "category": "finance",
+      "correct": true,
+      "answer": "111771.02"
+    },
+    {
+      "id": "finance-0126",
+      "category": "finance",
+      "correct": true,
+      "answer": "10143.50"
+    },
+    {
+      "id": "finance-0127",
+      "category": "finance",
+      "correct": true,
+      "answer": "234.73"
+    },
+    {
+      "id": "finance-0128",
+      "category": "finance",
+      "correct": true,
+      "answer": "321986.14"
+    },
+    {
+      "id": "finance-0129",
+      "category": "finance",
+      "correct": true,
+      "answer": "4.39"
+    },
+    {
+      "id": "finance-0130",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.1831"
+    },
+    {
+      "id": "finance-0131",
+      "category": "finance",
+      "correct": true,
+      "answer": "136512.46"
+    },
+    {
+      "id": "finance-0132",
+      "category": "finance",
+      "correct": true,
+      "answer": "15893.45"
+    },
+    {
+      "id": "finance-0133",
+      "category": "finance",
+      "correct": true,
+      "answer": "6774.44"
+    },
+    {
+      "id": "finance-0134",
+      "category": "finance",
+      "correct": true,
+      "answer": "370198.37"
+    },
+    {
+      "id": "finance-0135",
+      "category": "finance",
+      "correct": true,
+      "answer": "94.44"
+    },
+    {
+      "id": "finance-0136",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.1831"
+    },
+    {
+      "id": "finance-0137",
+      "category": "finance",
+      "correct": true,
+      "answer": "150420.76"
+    },
+    {
+      "id": "finance-0138",
+      "category": "finance",
+      "correct": true,
+      "answer": "95102.75"
+    },
+    {
+      "id": "finance-0139",
+      "category": "finance",
+      "correct": true,
+      "answer": "2648.19"
+    },
+    {
+      "id": "finance-0140",
+      "category": "finance",
+      "correct": true,
+      "answer": "37960.42"
+    },
+    {
+      "id": "finance-0141",
+      "category": "finance",
+      "correct": true,
+      "answer": "-10.96"
+    },
+    {
+      "id": "finance-0142",
+      "category": "finance",
+      "correct": true,
+      "answer": "27.9478"
+    },
+    {
+      "id": "finance-0143",
+      "category": "finance",
+      "correct": true,
+      "answer": "360934.96"
+    },
+    {
+      "id": "finance-0144",
+      "category": "finance",
+      "correct": true,
+      "answer": "1203.01"
+    },
+    {
+      "id": "finance-0145",
+      "category": "finance",
+      "correct": true,
+      "answer": "2079.01"
+    },
+    {
+      "id": "finance-0146",
+      "category": "finance",
+      "correct": true,
+      "answer": "28505.35"
+    },
+    {
+      "id": "finance-0147",
+      "category": "finance",
+      "correct": true,
+      "answer": "34.00"
+    },
+    {
+      "id": "finance-0148",
+      "category": "finance",
+      "correct": true,
+      "answer": "3.0453"
+    },
+    {
+      "id": "finance-0149",
+      "category": "finance",
+      "correct": true,
+      "answer": "16889.34"
+    },
+    {
+      "id": "finance-0150",
+      "category": "finance",
+      "correct": true,
+      "answer": "8009.25"
+    },
+    {
+      "id": "finance-0151",
+      "category": "finance",
+      "correct": true,
+      "answer": "18861.83"
+    },
+    {
+      "id": "finance-0152",
+      "category": "finance",
+      "correct": true,
+      "answer": "34305.78"
+    },
+    {
+      "id": "finance-0153",
+      "category": "finance",
+      "correct": true,
+      "answer": "68.80"
+    },
+    {
+      "id": "finance-0154",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.3705"
+    },
+    {
+      "id": "finance-0155",
+      "category": "finance",
+      "correct": true,
+      "answer": "68160.21"
+    },
+    {
+      "id": "finance-0156",
+      "category": "finance",
+      "correct": true,
+      "answer": "68116.45"
+    },
+    {
+      "id": "finance-0157",
+      "category": "finance",
+      "correct": true,
+      "answer": "629.61"
+    },
+    {
+      "id": "finance-0158",
+      "category": "finance",
+      "correct": true,
+      "answer": "58357.14"
+    },
+    {
+      "id": "finance-0159",
+      "category": "finance",
+      "correct": true,
+      "answer": "51.72"
+    },
+    {
+      "id": "finance-0160",
+      "category": "finance",
+      "correct": true,
+      "answer": "12.7341"
+    },
+    {
+      "id": "finance-0161",
+      "category": "finance",
+      "correct": true,
+      "answer": "77986.62"
+    },
+    {
+      "id": "finance-0162",
+      "category": "finance",
+      "correct": true,
+      "answer": "1269.03"
+    },
+    {
+      "id": "finance-0163",
+      "category": "finance",
+      "correct": true,
+      "answer": "15750.00"
+    },
+    {
+      "id": "finance-0164",
+      "category": "finance",
+      "correct": true,
+      "answer": "114175.45"
+    },
+    {
+      "id": "finance-0165",
+      "category": "finance",
+      "correct": true,
+      "answer": "40.20"
+    },
+    {
+      "id": "finance-0166",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.5045"
+    },
+    {
+      "id": "finance-0167",
+      "category": "finance",
+      "correct": true,
+      "answer": "118742.86"
+    },
+    {
+      "id": "finance-0168",
+      "category": "finance",
+      "correct": true,
+      "answer": "8.89"
+    },
+    {
+      "id": "finance-0169",
+      "category": "finance",
+      "correct": true,
+      "answer": "275.79"
+    },
+    {
+      "id": "finance-0170",
+      "category": "finance",
+      "correct": true,
+      "answer": "48990.79"
+    },
+    {
+      "id": "finance-0171",
+      "category": "finance",
+      "correct": true,
+      "answer": "-42.76"
+    },
+    {
+      "id": "finance-0172",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.2519"
+    },
+    {
+      "id": "finance-0173",
+      "category": "finance",
+      "correct": true,
+      "answer": "180082.08"
+    },
+    {
+      "id": "finance-0174",
+      "category": "finance",
+      "correct": true,
+      "answer": "313.43"
+    },
+    {
+      "id": "finance-0175",
+      "category": "finance",
+      "correct": true,
+      "answer": "645.66"
+    },
+    {
+      "id": "finance-0176",
+      "category": "finance",
+      "correct": true,
+      "answer": "231832.47"
+    },
+    {
+      "id": "finance-0177",
+      "category": "finance",
+      "correct": true,
+      "answer": "70.48"
+    },
+    {
+      "id": "finance-0178",
+      "category": "finance",
+      "correct": true,
+      "answer": "4.5765"
+    },
+    {
+      "id": "finance-0179",
+      "category": "finance",
+      "correct": true,
+      "answer": "95041.11"
+    },
+    {
+      "id": "finance-0180",
+      "category": "finance",
+      "correct": true,
+      "answer": "469.29"
+    },
+    {
+      "id": "finance-0181",
+      "category": "finance",
+      "correct": true,
+      "answer": "21930.95"
+    },
+    {
+      "id": "finance-0182",
+      "category": "finance",
+      "correct": true,
+      "answer": "43291.88"
+    },
+    {
+      "id": "finance-0183",
+      "category": "finance",
+      "correct": true,
+      "answer": "-8.63"
+    },
+    {
+      "id": "finance-0184",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.6845"
+    },
+    {
+      "id": "finance-0185",
+      "category": "finance",
+      "correct": true,
+      "answer": "290122.83"
+    },
+    {
+      "id": "finance-0186",
+      "category": "finance",
+      "correct": true,
+      "answer": "6167.94"
+    },
+    {
+      "id": "finance-0187",
+      "category": "finance",
+      "correct": true,
+      "answer": "493.25"
+    },
+    {
+      "id": "finance-0188",
+      "category": "finance",
+      "correct": true,
+      "answer": "39338.33"
+    },
+    {
+      "id": "finance-0189",
+      "category": "finance",
+      "correct": true,
+      "answer": "25.58"
+    },
+    {
+      "id": "finance-0190",
+      "category": "finance",
+      "correct": true,
+      "answer": "26.4500"
+    },
+    {
+      "id": "finance-0191",
+      "category": "finance",
+      "correct": true,
+      "answer": "204560.92"
+    },
+    {
+      "id": "finance-0192",
+      "category": "finance",
+      "correct": true,
+      "answer": "4029.95"
+    },
+    {
+      "id": "finance-0193",
+      "category": "finance",
+      "correct": true,
+      "answer": "31782.57"
+    },
+    {
+      "id": "finance-0194",
+      "category": "finance",
+      "correct": true,
+      "answer": "20274.78"
+    },
+    {
+      "id": "finance-0195",
+      "category": "finance",
+      "correct": true,
+      "answer": "75.49"
+    },
+    {
+      "id": "finance-0196",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.2519"
+    },
+    {
+      "id": "finance-0197",
+      "category": "finance",
+      "correct": true,
+      "answer": "256327.30"
+    },
+    {
+      "id": "finance-0198",
+      "category": "finance",
+      "correct": true,
+      "answer": "253.63"
+    },
+    {
+      "id": "finance-0199",
+      "category": "finance",
+      "correct": true,
+      "answer": "1185.45"
+    },
+    {
+      "id": "finance-0200",
+      "category": "finance",
+      "correct": true,
+      "answer": "25057.97"
+    },
+    {
+      "id": "finance-0201",
+      "category": "finance",
+      "correct": true,
+      "answer": "-15.55"
+    },
+    {
+      "id": "finance-0202",
+      "category": "finance",
+      "correct": true,
+      "answer": "3.0339"
+    },
+    {
+      "id": "finance-0203",
+      "category": "finance",
+      "correct": true,
+      "answer": "230537.90"
+    },
+    {
+      "id": "finance-0204",
+      "category": "finance",
+      "correct": true,
+      "answer": "1031.24"
+    },
+    {
+      "id": "finance-0205",
+      "category": "finance",
+      "correct": true,
+      "answer": "783.33"
+    },
+    {
+      "id": "finance-0206",
+      "category": "finance",
+      "correct": true,
+      "answer": "36862.88"
+    },
+    {
+      "id": "finance-0207",
+      "category": "finance",
+      "correct": true,
+      "answer": "46.36"
+    },
+    {
+      "id": "finance-0208",
+      "category": "finance",
+      "correct": true,
+      "answer": "12.7341"
+    },
+    {
+      "id": "finance-0209",
+      "category": "finance",
+      "correct": true,
+      "answer": "178603.11"
+    },
+    {
+      "id": "finance-0210",
+      "category": "finance",
+      "correct": true,
+      "answer": "8044.75"
+    },
+    {
+      "id": "finance-0211",
+      "category": "finance",
+      "correct": true,
+      "answer": "13148.14"
+    },
+    {
+      "id": "finance-0212",
+      "category": "finance",
+      "correct": true,
+      "answer": "51069.24"
+    },
+    {
+      "id": "finance-0213",
+      "category": "finance",
+      "correct": true,
+      "answer": "41.04"
+    },
+    {
+      "id": "finance-0214",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.2395"
+    },
+    {
+      "id": "finance-0215",
+      "category": "finance",
+      "correct": true,
+      "answer": "202600.62"
+    },
+    {
+      "id": "finance-0216",
+      "category": "finance",
+      "correct": true,
+      "answer": "93430.55"
+    },
+    {
+      "id": "finance-0217",
+      "category": "finance",
+      "correct": true,
+      "answer": "4402.18"
+    },
+    {
+      "id": "finance-0218",
+      "category": "finance",
+      "correct": true,
+      "answer": "34423.24"
+    },
+    {
+      "id": "finance-0219",
+      "category": "finance",
+      "correct": true,
+      "answer": "-25.35"
+    },
+    {
+      "id": "finance-0220",
+      "category": "finance",
+      "correct": true,
+      "answer": "27.3230"
+    },
+    {
+      "id": "finance-0221",
+      "category": "finance",
+      "correct": true,
+      "answer": "77415.06"
+    },
+    {
+      "id": "finance-0222",
+      "category": "finance",
+      "correct": true,
+      "answer": "1747.25"
+    },
+    {
+      "id": "finance-0223",
+      "category": "finance",
+      "correct": true,
+      "answer": "65199.08"
+    },
+    {
+      "id": "finance-0224",
+      "category": "finance",
+      "correct": true,
+      "answer": "3255.41"
+    },
+    {
+      "id": "finance-0225",
+      "category": "finance",
+      "correct": true,
+      "answer": "62.60"
+    },
+    {
+      "id": "finance-0226",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.4955"
+    },
+    {
+      "id": "finance-0227",
+      "category": "finance",
+      "correct": true,
+      "answer": "177833.40"
+    },
+    {
+      "id": "finance-0228",
+      "category": "finance",
+      "correct": true,
+      "answer": "15053.30"
+    },
+    {
+      "id": "finance-0229",
+      "category": "finance",
+      "correct": true,
+      "answer": "3976.04"
+    },
+    {
+      "id": "finance-0230",
+      "category": "finance",
+      "correct": true,
+      "answer": "183029.57"
+    },
+    {
+      "id": "finance-0231",
+      "category": "finance",
+      "correct": true,
+      "answer": "58.10"
+    },
+    {
+      "id": "finance-0232",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.7164"
+    },
+    {
+      "id": "finance-0233",
+      "category": "finance",
+      "correct": true,
+      "answer": "43310.36"
+    },
+    {
+      "id": "finance-0234",
+      "category": "finance",
+      "correct": true,
+      "answer": "2194.18"
+    },
+    {
+      "id": "finance-0235",
+      "category": "finance",
+      "correct": true,
+      "answer": "300.79"
+    },
+    {
+      "id": "finance-0236",
+      "category": "finance",
+      "correct": true,
+      "answer": "25730.53"
+    },
+    {
+      "id": "finance-0237",
+      "category": "finance",
+      "correct": true,
+      "answer": "40.17"
+    },
+    {
+      "id": "finance-0238",
+      "category": "finance",
+      "correct": true,
+      "answer": "26.4500"
+    },
+    {
+      "id": "finance-0239",
+      "category": "finance",
+      "correct": true,
+      "answer": "140044.03"
+    },
+    {
+      "id": "finance-0240",
+      "category": "finance",
+      "correct": true,
+      "answer": "9014.15"
+    },
+    {
+      "id": "finance-0241",
+      "category": "finance",
+      "correct": true,
+      "answer": "9003.84"
+    },
+    {
+      "id": "finance-0242",
+      "category": "finance",
+      "correct": true,
+      "answer": "20889.15"
+    },
+    {
+      "id": "finance-0243",
+      "category": "finance",
+      "correct": true,
+      "answer": "34.69"
+    },
+    {
+      "id": "finance-0244",
+      "category": "finance",
+      "correct": true,
+      "answer": "28.1980"
+    },
+    {
+      "id": "finance-0245",
+      "category": "finance",
+      "correct": true,
+      "answer": "107926.96"
+    },
+    {
+      "id": "finance-0246",
+      "category": "finance",
+      "correct": true,
+      "answer": "5316.36"
+    },
+    {
+      "id": "finance-0247",
+      "category": "finance",
+      "correct": true,
+      "answer": "66.47"
+    },
+    {
+      "id": "finance-0248",
+      "category": "finance",
+      "correct": true,
+      "answer": "63064.68"
+    },
+    {
+      "id": "finance-0249",
+      "category": "finance",
+      "correct": true,
+      "answer": "76.33"
+    },
+    {
+      "id": "finance-0250",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.4604"
+    },
+    {
+      "id": "finance-0251",
+      "category": "finance",
+      "correct": true,
+      "answer": "222075.06"
+    },
+    {
+      "id": "finance-0252",
+      "category": "finance",
+      "correct": true,
+      "answer": "16269.38"
+    },
+    {
+      "id": "finance-0253",
+      "category": "finance",
+      "correct": true,
+      "answer": "1024.36"
+    },
+    {
+      "id": "finance-0254",
+      "category": "finance",
+      "correct": true,
+      "answer": "308289.64"
+    },
+    {
+      "id": "finance-0255",
+      "category": "finance",
+      "correct": true,
+      "answer": "15.32"
+    },
+    {
+      "id": "finance-0256",
+      "category": "finance",
+      "correct": true,
+      "answer": "4.6008"
+    },
+    {
+      "id": "finance-0257",
+      "category": "finance",
+      "correct": true,
+      "answer": "342249.36"
+    },
+    {
+      "id": "finance-0258",
+      "category": "finance",
+      "correct": true,
+      "answer": "230.41"
+    },
+    {
+      "id": "finance-0259",
+      "category": "finance",
+      "correct": true,
+      "answer": "13007.29"
+    },
+    {
+      "id": "finance-0260",
+      "category": "finance",
+      "correct": true,
+      "answer": "11550.21"
+    },
+    {
+      "id": "finance-0261",
+      "category": "finance",
+      "correct": true,
+      "answer": "108.81"
+    },
+    {
+      "id": "finance-0262",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.2395"
+    },
+    {
+      "id": "finance-0263",
+      "category": "finance",
+      "correct": true,
+      "answer": "295760.95"
+    },
+    {
+      "id": "finance-0264",
+      "category": "finance",
+      "correct": true,
+      "answer": "460.73"
+    },
+    {
+      "id": "finance-0265",
+      "category": "finance",
+      "correct": true,
+      "answer": "445.03"
+    },
+    {
+      "id": "finance-0266",
+      "category": "finance",
+      "correct": true,
+      "answer": "17934.37"
+    },
+    {
+      "id": "finance-0267",
+      "category": "finance",
+      "correct": true,
+      "answer": "6.13"
+    },
+    {
+      "id": "finance-0268",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.5045"
+    },
+    {
+      "id": "finance-0269",
+      "category": "finance",
+      "correct": true,
+      "answer": "411648.74"
+    },
+    {
+      "id": "finance-0270",
+      "category": "finance",
+      "correct": true,
+      "answer": "14615.65"
+    },
+    {
+      "id": "finance-0271",
+      "category": "finance",
+      "correct": true,
+      "answer": "307.83"
+    },
+    {
+      "id": "finance-0272",
+      "category": "finance",
+      "correct": true,
+      "answer": "9083.07"
+    },
+    {
+      "id": "finance-0273",
+      "category": "finance",
+      "correct": true,
+      "answer": "102.15"
+    },
+    {
+      "id": "finance-0274",
+      "category": "finance",
+      "correct": true,
+      "answer": "4.5940"
+    },
+    {
+      "id": "finance-0275",
+      "category": "finance",
+      "correct": true,
+      "answer": "82190.63"
+    },
+    {
+      "id": "finance-0276",
+      "category": "finance",
+      "correct": true,
+      "answer": "445.26"
+    },
+    {
+      "id": "finance-0277",
+      "category": "finance",
+      "correct": true,
+      "answer": "1042.02"
+    },
+    {
+      "id": "finance-0278",
+      "category": "finance",
+      "correct": true,
+      "answer": "13993.46"
+    },
+    {
+      "id": "finance-0279",
+      "category": "finance",
+      "correct": true,
+      "answer": "56.86"
+    },
+    {
+      "id": "finance-0280",
+      "category": "finance",
+      "correct": true,
+      "answer": "10.2395"
+    },
+    {
+      "id": "finance-0281",
+      "category": "finance",
+      "correct": true,
+      "answer": "103128.42"
+    },
+    {
+      "id": "finance-0282",
+      "category": "finance",
+      "correct": true,
+      "answer": "2234.24"
+    },
+    {
+      "id": "finance-0283",
+      "category": "finance",
+      "correct": true,
+      "answer": "39784.41"
+    },
+    {
+      "id": "finance-0284",
+      "category": "finance",
+      "correct": true,
+      "answer": "13865.19"
+    },
+    {
+      "id": "finance-0285",
+      "category": "finance",
+      "correct": true,
+      "answer": "74.07"
+    },
+    {
+      "id": "finance-0286",
+      "category": "finance",
+      "correct": true,
+      "answer": "19.5618"
+    },
+    {
+      "id": "finance-0287",
+      "category": "finance",
+      "correct": true,
+      "answer": "207331.40"
+    },
+    {
+      "id": "finance-0288",
+      "category": "finance",
+      "correct": true,
+      "answer": "732.60"
+    },
+    {
+      "id": "finance-0289",
+      "category": "finance",
+      "correct": true,
+      "answer": "3343.75"
+    },
+    {
+      "id": "finance-0290",
+      "category": "finance",
+      "correct": true,
+      "answer": "6687.49"
+    },
+    {
+      "id": "finance-0291",
+      "category": "finance",
+      "correct": true,
+      "answer": "61.56"
+    },
+    {
+      "id": "finance-0292",
+      "category": "finance",
+      "correct": true,
+      "answer": "12.7341"
+    },
+    {
+      "id": "finance-0293",
+      "category": "finance",
+      "correct": true,
+      "answer": "72440.12"
+    },
+    {
+      "id": "finance-0294",
+      "category": "finance",
+      "correct": true,
+      "answer": "1529.62"
+    },
+    {
+      "id": "finance-0295",
+      "category": "finance",
+      "correct": true,
+      "answer": "560.36"
+    },
+    {
+      "id": "finance-0296",
+      "category": "finance",
+      "correct": true,
+      "answer": "136345.42"
+    },
+    {
+      "id": "finance-0297",
+      "category": "finance",
+      "correct": true,
+      "answer": "29.08"
+    },
+    {
+      "id": "finance-0298",
+      "category": "finance",
+      "correct": true,
+      "answer": "28.2633"
+    },
+    {
+      "id": "finance-0299",
+      "category": "finance",
+      "correct": true,
+      "answer": "108621.61"
+    },
+    {
+      "id": "finance-0300",
+      "category": "finance",
+      "correct": true,
+      "answer": "1482.30"
+    }
+  ]
+}
