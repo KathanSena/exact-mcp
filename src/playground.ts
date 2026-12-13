@@ -2,7 +2,7 @@ import { createServer } from "node:http";
 import { runToolSafe, EXAMPLES, TOOL_NAMES } from "./registry.js";
 import { naive } from "./naive.js";
 
-const PAGE = `<!doctype html>
+export const PAGE = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Exact MCP playground</title>
 <style>

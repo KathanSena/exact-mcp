@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build && node scripts/gen-public.mjs",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" },
+    { "source": "/api/:tool", "destination": "/api/tool?tool=:tool" }
+  ]
+}

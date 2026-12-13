@@ -24,3 +24,6 @@ Only build inside the official 48-hour window (Dec 11 16:00 UTC to Dec 13 16:00 
 - Pitch deck (3-5 slides: problem, how it works, benchmark chart, demo, limitations).
 - Optional: run `npm run bench:llm` with your API key and add the model rows to the README.
 - Host the playground (e.g. any Node host) for the demo URL, or submit the repo URL plus video.
+
+## Remote MCP endpoint
+Deployed on Vercel, `POST /mcp` is a stateless Streamable HTTP MCP server. Add `https://<your-app>.vercel.app/mcp` to any MCP client.
