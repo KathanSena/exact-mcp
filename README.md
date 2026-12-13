@@ -128,3 +128,7 @@ docs/                     architecture, demo script, submission checklist, image
 ```
 
 License: MIT
+
+## Hosted endpoint
+
+When deployed to Vercel, `POST /mcp` is a stateless Streamable HTTP MCP server. Add `https://<your-app>.vercel.app/mcp` as a remote MCP server in any compatible client. The web playground is served at `/`, and `POST /api/<tool>` returns the result plus the float baseline.
